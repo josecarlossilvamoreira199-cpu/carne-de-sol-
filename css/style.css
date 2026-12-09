@@ -1,1 +1,53 @@
+/* ... existing code ... */
+.wood-footer {
+background: linear-gradient(180deg, #291D18 0%, #1C1310 100%);
+}
 
+/* ========================================================= /
+/ Refinamentos Visuais, Acessibilidade e Responsividade    /
+/ ========================================================= */
+
+html {
+scroll-behavior: smooth;
+}
+
+/* Destaque visível ao navegar com a tecla Tab */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+outline: 2px solid #B45309;
+outline-offset: 2px;
+}
+
+/* Elevação suave nos cartões e artigos do conteúdo */
+.card-surface,
+article.bg-white {
+transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card-surface:hover {
+border-color: rgba(180, 83, 9, 0.45);
+}
+
+/* Barra de rolagem discreta em telas maiores */
+::-webkit-scrollbar {
+width: 8px;
+height: 8px;
+}
+
+::-webkit-scrollbar-track {
+background: #F0EAE0;
+}
+
+::-webkit-scrollbar-thumb {
+background: #9A3412;
+border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+background: #7C2D12;
+}
+
+.fade-in {
+/* ... existing code ... */

@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carne de sol em Carlos Chagas, MG | Patrimônio e Tradição do Vale do Mucuri</title>
+  <meta name="description" content="Conheça o patrimônio cultural, o que a carne de sol traz para Carlos Chagas, MG, pesquisas e referências externas e os restaurantes tradicionais da cidade." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            parchment: '#FAF7F2',
+            parchmentDark: '#F0EAE0',
+            terracotta: '#7C2D12',
+            terracottaDark: '#991B1B',
+            ochre: '#B45309',
+            ochreLight: '#FEF3C7',
+            charcoal: '#231F20',
+            warmGray: '#57534E',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #2B1810;
+      background-image: linear-gradient(rgba(43, 24, 16, 0.78), rgba(247, 239, 229, 0.88)),
+        url("https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=80");
+      background-attachment: fixed;
+      background-size: cover;
+      background-position: center;
+      color: #231F20;
+      font-family: 'Inter', sans-serif;
+    }
+    .font-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    .hero-gradient {
+      background-color: rgba(255, 253, 249, 0.92);
+      background-image: linear-gradient(120deg, rgba(255, 253, 249, 0.94) 35%, rgba(254, 243, 199, 0.84) 100%),
+        url("https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80");
+      background-size: cover;
+      background-position: center;
+      backdrop-filter: blur(6px);
+    }
+    .card-surface {
+      background-color: rgba(255, 253, 250, 0.95);
+      backdrop-filter: blur(4px);
+    }
+    .wood-footer {
+      background: linear-gradient(180deg, #291D18 0%, #1C1310 100%);
+    }
+    .fade-in {
+      animation: fadeIn 0.25s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-terracotta selection:text-white">
+
+  <!-- Barra Superior do Aluno -->
+  <div class="bg-charcoal text-parchment text-xs sm:text-sm py-2.5 px-4 border-b border-ochre/40">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center px-2.5 py-0.5 rounded bg-ochreLight text-terracotta font-bold text-xs">
+          3º Ano · E.E. Dr. João Beraldo
+        </span>
+        <span class="hidden md:inline text-parchment/85">
+          Trabalho Final · Prof. André Gomes (Entrega: 11/12/2026)
+        </span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button type="button" onclick="toggleStudentModal()" class="inline-flex items-center gap-1.5 bg-terracotta hover:bg-terracottaDark text-white font-medium px-3 py-1.5 rounded-lg transition cursor-pointer shadow-sm">
+          <i data-lucide="edit-3" class="w-3.5 h-3.5"></i>
+          <span>Editar Dados, Entrevista e Instagram</span>
+        </button>
+        <button type="button" onclick="copyCurrentPageText()" class="inline-flex items-center gap-1.5 bg-parchment/15 hover:bg-parchment/25 text-parchment font-medium px-3 py-1.5 rounded-lg transition cursor-pointer">
+          <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+          <span>Copiar Texto</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cabeçalho e Navegação Principal (5 Páginas Obrigatórias) -->
+  <header class="bg-white/95 backdrop-blur-sm border-b-2 border-terracotta/25 sticky top-0 z-30 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+      <!-- Marca / Título do Site -->
+      <a href="#inicio" onclick="switchPage('inicio'); return false;" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-terracotta text-parchment flex items-center justify-center shadow-sm group-hover:bg-terracottaDark transition shrink-0">
+          <i data-lucide="sun" class="w-5 h-5 text-ochreLight"></i>
+        </div>
+        <div>
+          <span class="font-editorial font-bold text-lg sm:text-xl text-terracotta tracking-tight block leading-none">
+            Carne de sol de Carlos Chagas
+          </span>
+          <span class="text-xs text-warmGray font-medium tracking-wide uppercase">
+            Vale do Mucuri · Minas Gerais
+          </span>
+        </div>
+      </a>
+
+      <!-- Menu das 5 Páginas -->
+      <nav aria-label="Navegação principal entre as 5 páginas" class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto pb-1 lg:pb-0">
+        <a href="#inicio" id="nav-inicio" onclick="switchPage('inicio'); return false;" class="nav-btn px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition whitespace-nowrap cursor-pointer bg-terracotta text-white shadow-sm">
+          Início
+        </a>
+        <a href="#historia-cultura" id="nav-historia-cultura" onclick="switchPage('historia-cultura'); return false;" class="nav-btn px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition whitespace-nowrap cursor-pointer text-charcoal hover:bg-parchmentDark">
+          História e Cultura
+        </a>
+        <a href="#como-e-feita" id="nav-como-e-feita" onclick="switchPage('como-e-feita'); return false;" class="nav-btn px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition whitespace-nowrap cursor-pointer text-charcoal hover:bg-parchmentDark">
+          Como é feita
+        </a>
+        <a href="#onde-encontrar" id="nav-onde-encontrar" onclick="switchPage('onde-encontrar'); return false;" class="nav-btn px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition whitespace-nowrap cursor-pointer text-charcoal hover:bg-parchmentDark">
+          Onde encontrar
+        </a>
+        <a href="#fontes" id="nav-fontes" onclick="switchPage('fontes'); return false;" class="nav-btn px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition whitespace-nowrap cursor-pointer text-charcoal hover:bg-parchmentDark">
+          Fontes
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteúdo Dinâmico das 5 Páginas -->
+  <main class="flex-grow max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-10">
+
+    <!-- ========================================================= -->
+    <!-- PÁGINA 1: INÍCIO                                          -->
+    <!-- ========================================================= -->
+    <section id="page-inicio" aria-label="Início" class="page-section fade-in space-y-10">
+
+      <!-- Hero Editorial com Gradiente Quente -->
+      <article class="hero-gradient rounded-2xl border-2 border-ochre/30 shadow-md overflow-hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <div class="lg:col-span-7 p-6 sm:p-10 flex flex-col justify-center space-y-5">
+            <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-ochreLight text-terracotta text-xs font-bold uppercase tracking-wider">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+              Patrimônio Cultural & Gastronomia Mineira
+            </div>
+
+            <h1 class="font-editorial text-3xl sm:text-4xl lg:text-5xl font-extrabold text-charcoal leading-tight">
+              Carne de sol em Carlos Chagas, MG
+            </h1>
+
+            <p class="text-base sm:text-lg text-warmGray leading-relaxed">
+              A <strong class="text-charcoal font-semibold">Carne de sol em Carlos Chagas, MG</strong> é expressão viva do patrimônio cultural e gastronômico do Vale do Mucuri. Ligada à história da pecuária na chamada <em class="text-terracotta font-semibold">"Capital do Boi"</em>, ela movimenta o comércio local, fortalece o turismo regional e projeta o nome do município em reportagens e eventos esportivos-culturais.
+            </p>
+
+            <div class="pt-2 flex flex-wrap gap-3">
+              <button type="button" onclick="switchPage('historia-cultura')" class="inline-flex items-center gap-2 bg-ochre hover:bg-terracotta text-white font-semibold px-4 py-3 rounded-xl transition shadow-sm cursor-pointer text-sm">
+                <span>Patrimônio e Cultura</span>
+                <i data-lucide="landmark" class="w-4 h-4"></i>
+              </button>
+              <button type="button" onclick="switchPage('como-e-feita')" class="inline-flex items-center gap-2 bg-terracotta hover:bg-terracottaDark text-white font-semibold px-5 py-3 rounded-xl transition shadow-sm cursor-pointer text-sm">
+                <span>Conhecer o Preparo</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+              <button type="button" onclick="switchPage('onde-encontrar')" class="inline-flex items-center gap-2 bg-parchment hover:bg-parchmentDark text-charcoal border border-ochre/40 font-semibold px-4 py-3 rounded-xl transition cursor-pointer text-sm">
+                <i data-lucide="store" class="w-4 h-4 text-terracotta"></i>
+                <span>Onde Comprar</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Moldura da Foto 1 (Início) -->
+          <div class="lg:col-span-5 bg-gradient-to-br from-terracotta/10 to-ochre/20 p-5 sm:p-6 flex flex-col justify-center border-t lg:border-t-0 lg:border-l border-ochre/25">
+            <figure class="space-y-3">
+              <div class="text-[11px] font-bold uppercase tracking-wider text-terracotta">
+                <span>Imagem Explicativa · Início</span>
+              </div>
+              <div class="relative rounded-2xl overflow-hidden bg-white border-2 border-terracotta/40 shadow-md aspect-[4/3] w-full flex items-center justify-center group">
+                <img id="preview-photo-1" src="foto1.jpg" alt="Peça artesanal de carne de sol em Carlos Chagas, MG" class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80';" />
+              </div>
+              <figcaption class="text-xs text-warmGray italic leading-snug bg-white/85 p-2.5 rounded-lg border border-ochre/20">
+                <strong>Explicação da imagem:</strong> <span id="caption-photo-1">Peça artesanal de carne de sol em Carlos Chagas, MG, símbolo da tradição pecuária e culinária que compõe o patrimônio cultural do município.</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- O que o Assunto Traz para Carlos Chagas, MG -->
+      <article class="bg-gradient-to-r from-ochreLight via-amber-100 to-orange-100 rounded-2xl p-6 sm:p-8 border-2 border-ochre/30 shadow-sm space-y-5">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-terracotta">Impacto Local & Identidade</span>
+          <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-charcoal mt-1">
+            O que a carne de sol traz para Carlos Chagas, MG?
+          </h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm text-charcoal">
+          <div class="bg-white/95 p-4 rounded-xl border border-ochre/20 space-y-1.5">
+            <strong class="text-terracotta block">Geração de Renda e Comércio</strong>
+            <p class="text-warmGray leading-relaxed">
+              Movimenta açougues, casas de carnes, bares, restaurantes e produtores rurais de <strong>Carlos Chagas, MG</strong>, valorizando o rebanho bovino local e mantendo empregos na cidade.
+            </p>
+          </div>
+          <div class="bg-white/95 p-4 rounded-xl border border-ochre/20 space-y-1.5">
+            <strong class="text-terracotta block">Turismo e Visibilidade Regional</strong>
+            <p class="text-warmGray leading-relaxed">
+              Atrai ciclistas e visitantes de outras regiões em eventos como o <em>Pedal da Carne de Sol</em> na Rota Bahia-Minas, impulsionando hotéis, alimentação e rotas rurais.
+            </p>
+          </div>
+          <div class="bg-white/95 p-4 rounded-xl border border-ochre/20 space-y-1.5">
+            <strong class="text-terracotta block">Patrimônio e Memória Coletiva</strong>
+            <p class="text-warmGray leading-relaxed">
+              Preserva saberes transmitidos entre gerações no Vale do Mucuri e reforça o orgulho cultural dos moradores ao apresentar a cidade fora de suas fronteiras.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Pesquisas e Referências Mostrando Outros Lugares Citando Carlos Chagas -->
+      <article class="card-surface rounded-2xl p-6 sm:p-8 border border-ochre/25 shadow-sm space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-ochre/20 pb-4">
+          <div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-terracotta">
+              <i data-lucide="newspaper" class="w-4 h-4"></i>
+              Pesquisas e Referências Externas sobre Carlos Chagas, MG
+            </span>
+            <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-charcoal mt-1">
+              Outros lugares e publicações que referenciam a carne de sol de Carlos Chagas
+            </h2>
+          </div>
+          <span class="text-xs font-medium text-warmGray bg-ochreLight/70 px-3 py-1 rounded-full self-start sm:self-auto">
+            Levantamento de Fontes · Vale do Mucuri e MG
+          </span>
+        </div>
+
+        <p class="text-sm text-warmGray leading-relaxed">
+          Em pesquisas na internet, portais de notícias, páginas de turismo regional e plataformas de eventos esportivos, a <strong>carne de sol de Carlos Chagas, MG</strong> aparece associada ao cicloturismo, à gastronomia do Vale do Mucuri e à Rota Bahia-Minas:
+        </p>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Coluna de Pesquisas e Matérias que Citam Carlos Chagas -->
+          <div class="lg:col-span-7 space-y-4">
+            <!-- Referência 1: Agência Sebrae Minas -->
+            <article class="bg-gradient-to-br from-parchment to-ochreLight/40 rounded-2xl p-5 border border-ochre/30 space-y-2.5">
+              <div class="flex flex-wrap items-center gap-2 text-xs font-bold text-terracotta uppercase tracking-wider">
+                <span class="px-2 py-0.5 rounded bg-terracotta text-white">Agência Sebrae Minas</span>
+                <span>Cultura Empreendedora · Rota Bahia-Minas</span>
+              </div>
+              <h3 class="font-editorial text-lg sm:text-xl font-bold text-charcoal leading-snug">
+                “Pedal da Carne de Sol movimenta a Rota Bahia-Minas” em Carlos Chagas, MG
+              </h3>
+              <p class="text-sm text-warmGray leading-relaxed">
+                Publicações da <strong>Agência Sebrae Minas</strong> destacam o <em>Pedal da Carne de Sol</em> em <strong>Carlos Chagas, MG</strong> no Vale do Mucuri, conectando cicloturismo, empreendedorismo local e gastronomia regional ao longo do antigo traçado da Estrada de Ferro Bahia-Minas.
+              </p>
+              <div class="pt-2 border-t border-ochre/20 flex items-center justify-between text-xs">
+                <span class="text-warmGray">Referência: Sebrae Minas (ASN MG)</span>
+                <a href="https://mg.agenciasebrae.com.br/cultura-empreendedora/pedal-da-carne-de-sol-movimenta-a-rota-bahia-minas-neste-domingo-17-5-inscricoes-ainda-estao-abertas/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-terracotta font-semibold hover:underline">
+                  <span>Ver matéria do Sebrae</span>
+                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Referência 2: Inter TV Notícia / Globoplay -->
+            <article class="bg-white rounded-2xl p-5 border border-ochre/30 space-y-2.5">
+              <div class="flex flex-wrap items-center gap-2 text-xs font-bold text-terracotta uppercase tracking-wider">
+                <span class="px-2 py-0.5 rounded bg-ochreLight text-terracotta">Reportagem Televisiva</span>
+                <span>Inter TV Notícia · Globoplay</span>
+              </div>
+              <h3 class="font-editorial text-lg sm:text-xl font-bold text-charcoal leading-snug">
+                Cobertura regional: “Pedal da Carne de Sol é realizado em Carlos Chagas”
+              </h3>
+              <p class="text-sm text-warmGray leading-relaxed">
+                A cobertura da <strong>Inter TV</strong> disponível no <strong>Globoplay</strong> mostra a realização do evento em <strong>Carlos Chagas, MG</strong> no contexto da Rota Minas-Bahia, evidenciando como a carne de sol dá identidade a encontros regionais de esporte e lazer.
+              </p>
+              <div class="pt-2 border-t border-ochre/20 flex items-center justify-between text-xs">
+                <span class="text-warmGray">Referência: Globoplay / Inter TV</span>
+                <a href="https://globoplay.globo.com/v/12609421/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-terracotta font-semibold hover:underline">
+                  <span>Assistir no Globoplay</span>
+                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Referência 3: Rota Bahia-Minas & Eventos Regionais -->
+            <article class="bg-white rounded-2xl p-5 border border-ochre/30 space-y-2.5">
+              <div class="flex flex-wrap items-center gap-2 text-xs font-bold text-terracotta uppercase tracking-wider">
+                <span class="px-2 py-0.5 rounded bg-ochreLight text-terracotta">Rotas e Eventos</span>
+                <span>Rota Bahia-Minas · Sympla · Fotop</span>
+              </div>
+              <h3 class="font-editorial text-lg sm:text-xl font-bold text-charcoal leading-snug">
+                Circuito regional, inscrições e registros fotográficos do Pedal da Carne de Sol
+              </h3>
+              <p class="text-sm text-warmGray leading-relaxed">
+                Em portais como a <strong>Rota Bahia-Minas</strong> (que abrange municípios como Poté, Teófilo Otoni e Carlos Chagas), plataformas de eventos como a <strong>Sympla</strong> e álbuns do evento (como o <em>3º Pedal da Carne de Sol</em> em Carlos Chagas), o tema aparece como marca de hospitalidade e gastronomia do território.
+              </p>
+              <div class="pt-2 border-t border-ochre/20 flex flex-wrap items-center justify-between gap-2 text-xs">
+                <span class="text-warmGray">Referências externas em MG / Bahia-Minas</span>
+                <a href="https://www.rotabahiaminas.com.br/pote-teofilootoni" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-terracotta font-semibold hover:underline">
+                  <span>Ver Rota Bahia-Minas</span>
+                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Coluna de Entrevista com Comerciante de Carlos Chagas, MG -->
+          <aside class="lg:col-span-5 bg-terracotta text-parchment rounded-2xl p-6 flex flex-col justify-between space-y-5 shadow-sm">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-ochre text-charcoal text-xs font-extrabold uppercase tracking-wider">
+                  <i data-lucide="mic" class="w-3.5 h-3.5"></i>
+                  Entrevista em Carlos Chagas
+                </span>
+                <button type="button" onclick="toggleStudentModal()" class="text-xs text-ochreLight underline hover:text-white cursor-pointer">
+                  Editar nome
+                </button>
+              </div>
+
+              <h3 class="font-editorial text-xl font-bold text-white leading-snug">
+                O que diz quem trabalha com carne de sol na cidade
+              </h3>
+
+              <div class="space-y-3 text-sm leading-relaxed text-parchment/95 border-l-2 border-ochreLight pl-3.5">
+                <p>
+                  <strong class="text-ochreLight">Pergunta:</strong> <em>Por que a carne de sol de Carlos Chagas é tão procurada?</em>
+                </p>
+                <p id="home-interview-quote" class="italic">
+                  “O segredo da boa carne de sol aqui em Carlos Chagas é escolher uma peça fresca do gado da nossa região, abrir a manta na espessura certa e não exagerar no sal. Quando vai pra chapa com manteiga, ela derrete na boca.”
+                </p>
+              </div>
+            </div>
+
+            <div class="pt-3 border-t border-white/20 flex items-center justify-between gap-2">
+              <div>
+                <div id="home-interview-name" class="font-bold text-ochreLight text-sm">
+                  Sr. José Carlos (Clique em Editar para pôr seu entrevistado)
+                </div>
+                <div id="home-interview-role" class="text-xs text-parchment/80">
+                  Açougueiro local · Carlos Chagas, MG
+                </div>
+              </div>
+              <button type="button" onclick="switchPage('como-e-feita')" class="text-xs bg-white/15 hover:bg-white/25 text-white font-semibold px-3 py-1.5 rounded-lg transition cursor-pointer shrink-0">
+                Ver preparo →
+              </button>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- PÁGINA 2: HISTÓRIA E CULTURA (PATRIMÔNIO E IMPACTO LOCAL) -->
+    <!-- ========================================================= -->
+    <section id="page-historia-cultura" aria-label="História e Cultura" class="page-section hidden fade-in space-y-10">
+
+      <article class="bg-white rounded-2xl p-6 sm:p-8 border border-ochre/25 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-4">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ochreLight text-terracotta text-xs font-bold uppercase tracking-wider">
+            <i data-lucide="landmark" class="w-3.5 h-3.5"></i>
+            Patrimônio, Memória e Identidade Local
+          </span>
+          <h1 class="font-editorial text-3xl sm:text-4xl font-extrabold text-charcoal">
+            Patrimônio e Cultura da Carne de Sol em Carlos Chagas, MG
+          </h1>
+          <p class="text-warmGray leading-relaxed">
+            A tradição da carne de sol em <strong>Carlos Chagas, MG</strong> integra a memória histórica e o patrimônio culinário do Vale do Mucuri. Desde a formação do povoado de Urucu e a passagem da <strong>Estrada de Ferro Bahia-Minas</strong> até a emancipação do município em 1938, a pecuária moldou a economia e os hábitos alimentares da comunidade.
+          </p>
+          <p class="text-warmGray leading-relaxed">
+            Como patrimônio cultural ligado aos saberes e práticas alimentares, o preparo da carne de sol reúne conhecimento técnico, convivência familiar e identidade local. Em <strong>Carlos Chagas, MG</strong>, esse saber traz benefícios concretos ao fortalecer o comércio de carnes e refeições, incentivar eventos regionais como o <em>Pedal da Carne de Sol</em> e manter viva a cultura do Vale do Mucuri.
+          </p>
+        </div>
+
+        <!-- Imagem Explicativa da Página 2 -->
+        <figure class="lg:col-span-5 bg-parchment p-4 rounded-2xl border border-ochre/30 shadow-xs space-y-3">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-terracotta">
+            <span>Imagem Explicativa · Patrimônio e Cultura</span>
+          </div>
+          <div class="relative rounded-xl overflow-hidden bg-parchmentDark border border-ochre/30 aspect-[4/3] w-full flex items-center justify-center group">
+            <img id="preview-photo-historia" src="foto1.jpg" alt="Carne de sol tradicional ligada ao patrimônio e história de Carlos Chagas, MG" class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=80';" />
+          </div>
+          <figcaption class="text-xs text-warmGray italic leading-snug">
+            <strong>Explicação da imagem:</strong> A carne de sol representa o patrimônio gastronômico e pecuário de Carlos Chagas, MG, unindo tradição histórica, economia local e encontros culturais.
+          </figcaption>
+        </figure>
+      </article>
+
+      <!-- Espaços Tradicionais de Convivência e Gastronomia em Carlos Chagas -->
+      <article class="card-surface rounded-2xl p-6 sm:p-8 border border-ochre/25 shadow-sm space-y-5">
+        <div class="border-b border-ochre/20 pb-4">
+          <span class="text-xs font-bold uppercase tracking-wider text-terracotta">
+            Pontos de Encontro & Patrimônio Cultural / Público na Cidade
+          </span>
+          <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-charcoal mt-1">
+            Restaurantes e bares tradicionais de Carlos Chagas, MG
+          </h2>
+          <p class="text-sm text-warmGray mt-1.5 leading-relaxed">
+            Na vida cotidiana de <strong>Carlos Chagas, MG</strong>, bares e restaurantes locais ajudam a manter viva a sociabilidade e a cultura alimentar da cidade. Vale destacar a diferença entre um <strong>bem de patrimônio público municipal</strong> (propriedade ou tombamento oficial do poder público) e um <strong>estabelecimento privado tradicional</strong> que funciona como ponto de referência cultural e gastronômico para moradores e visitantes:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Bar Do Tião Brandão (Ki Bacana) -->
+          <div class="bg-white rounded-2xl p-5 border border-ochre/30 shadow-xs space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded bg-terracotta text-white text-xs font-bold">
+                Bar · Referência Local
+              </span>
+              <span class="text-xs font-semibold text-ochre">
+                4,8 ★ (118 avaliações) · R$ 20–120
+              </span>
+            </div>
+            <h3 class="font-editorial text-xl font-bold text-charcoal">
+              Bar Do Tião Brandão (Ki Bacana)
+            </h3>
+            <p class="text-xs font-medium text-warmGray flex items-center gap-1.5">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5 text-terracotta shrink-0"></i>
+              <span>R. Joaquim Murtinho, 154 · Refeição no local · Carlos Chagas, MG</span>
+            </p>
+            <p class="text-sm text-warmGray leading-relaxed">
+              Conhecido na cidade como <strong>Ki Bacana</strong>, o <strong>Bar Do Tião Brandão</strong> é um espaço popular de convivência e tira-gostos em <strong>Carlos Chagas, MG</strong>. Embora seja um estabelecimento comercial e não um órgão ou bem público oficial do município, sua trajetória na memória dos moradores ajuda a compor o patrimônio cultural e afetivo da vida urbana local.
+            </p>
+          </div>
+
+          <!-- Dainner Pizzaria e Restaurante -->
+          <div class="bg-white rounded-2xl p-5 border border-ochre/30 shadow-xs space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded bg-ochreLight text-terracotta text-xs font-bold">
+                Pizza e Restaurante · Tradição na Cidade
+              </span>
+              <span class="text-xs font-semibold text-ochre">
+                4,2 ★ (198 avaliações) · R$ 40–60
+              </span>
+            </div>
+            <h3 class="font-editorial text-xl font-bold text-charcoal">
+              Dainner Pizzaria e Restaurante
+            </h3>
+            <p class="text-xs font-medium text-warmGray flex items-center gap-1.5">
+              <i data-lucide="map-pin" class="w-3.5 h-3.5 text-terracotta shrink-0"></i>
+              <span>Av. Cap. João Pinto, 10 · Refeição no local e Para viagem · Carlos Chagas, MG</span>
+            </p>
+            <p class="text-sm text-warmGray leading-relaxed">
+              Localizada na <strong>Av. Cap. João Pinto, 10</strong>, a <strong>Dainner Pizzaria e Restaurante</strong> integra o roteiro gastronômico de <strong>Carlos Chagas, MG</strong> com opções para refeição no local e para viagem, reunindo famílias e visitantes. Assim como outros restaurantes tradicionais do município, representa a vitalidade da cultura alimentar local, ainda que não constitua patrimônio público estatal.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Dados IBGE + Pratos Típicos -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <aside class="lg:col-span-4 bg-terracotta text-parchment rounded-2xl p-6 sm:p-8 shadow-sm flex flex-col justify-between space-y-6">
+          <div>
+            <span class="inline-block px-2.5 py-1 rounded bg-white/15 text-ochreLight text-xs font-bold uppercase tracking-wider mb-3">
+              Dados Oficiais · IBGE
+            </span>
+            <h2 class="font-editorial text-2xl font-bold leading-snug">
+              A Força da "Capital do Boi"
+            </h2>
+            <p class="text-parchment/80 text-sm mt-2">
+              Indicadores que explicam a base pecuária que sustenta esse patrimônio em Carlos Chagas, MG:
+            </p>
+          </div>
+
+          <div class="space-y-4 border-t border-white/15 pt-4">
+            <div>
+              <div class="text-3xl font-extrabold text-ochreLight">221.260</div>
+              <div class="text-xs uppercase tracking-wider text-parchment/85">Cabeças de gado bovino (Rebanho local)</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold text-white">3.202,984 km²</div>
+              <div class="text-xs uppercase tracking-wider text-parchment/85">Área territorial no Vale do Mucuri</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold text-white">18.717 hab.</div>
+              <div class="text-xs uppercase tracking-wider text-parchment/85">População estimada do município</div>
+            </div>
+          </div>
+        </aside>
+
+        <article class="lg:col-span-8 card-surface rounded-2xl p-6 sm:p-8 border border-ochre/25 shadow-sm space-y-5">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-terracotta">Culinária do Vale do Mucuri</span>
+            <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-charcoal mt-1">
+              Pratos típicos com carne de sol em Carlos Chagas
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="bg-gradient-to-b from-white to-amber-50/60 p-5 rounded-2xl border border-ochre/30 shadow-xs space-y-2">
+              <div class="w-9 h-9 rounded-lg bg-terracotta text-ochreLight flex items-center justify-center font-bold">
+                <i data-lucide="flame" class="w-4 h-4"></i>
+              </div>
+              <h3 class="font-bold text-charcoal">Carne de Sol com Mandioca</h3>
+              <p class="text-sm text-warmGray leading-relaxed">
+                Acebolada na manteiga de garrafa, servida com mandioca (aipim) cozida bem macia ou frita. O clássico número um dos restaurantes de Carlos Chagas.
+              </p>
+            </div>
+
+            <div class="bg-gradient-to-b from-white to-amber-50/60 p-5 rounded-2xl border border-ochre/30 shadow-xs space-y-2">
+              <div class="w-9 h-9 rounded-lg bg-terracotta text-ochreLight flex items-center justify-center font-bold">
+                <i data-lucide="utensils" class="w-4 h-4"></i>
+              </div>
+              <h3 class="font-bold text-charcoal">Arroz com Carne de Sol e Pequi</h3>
+              <p class="text-sm text-warmGray leading-relaxed">
+                Receita tradicional que une cubos dourados de carne de sol ao aroma marcante do pequi do cerrado e tempero verde fresco.
+              </p>
+            </div>
+
+            <div class="bg-gradient-to-b from-white to-amber-50/60 p-5 rounded-2xl border border-ochre/30 shadow-xs space-y-2">
+              <div class="w-9 h-9 rounded-lg bg-terracotta text-ochreLight flex items-center justify-center font-bold">
+                <i data-lucide="soup" class="w-4 h-4"></i>
+              </div>
+              <h3 class="font-bold text-charcoal">Feijão-Tropeiro Regional</h3>
+              <p class="text-sm text-warmGray leading-relaxed">
+                Feijão-de-corda ou carioquinha misturado com farinha de mandioca torrada, torresmo, ovos e pedaços suculentos de carne de sol.
+              </p>
+            </div>
+
+            <div class="bg-gradient-to-b from-white to-amber-50/60 p-5 rounded-2xl border border-ochre/30 shadow-xs space-y-2">
+              <div class="w-9 h-9 rounded-lg bg-terracotta text-ochreLight flex items-center justify-center font-bold">
+                <i data-lucide="sparkles" class="w-4 h-4"></i>
+              </div>
+              <h3 class="font-bold text-charcoal">Paçoca & Escondidinho</h3>
+              <p class="text-sm text-warmGray leading-relaxed">
+                Carne de sol desfiada pilada com farinha de mandioca e cebola (paçoca) ou gratinada sob purê cremoso de mandioca com requeijão.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- PÁGINA 3: COMO É FEITA                                    -->
+    <!-- ========================================================= -->
+    <section id="page-como-e-feita" aria-label="Como é feita" class="page-section hidden fade-in space-y-10">
+
+      <!-- Cabeçalho da Página 3 -->
+      <article class="bg-white rounded-2xl p-6 sm:p-8 border border-ochre/25 shadow-sm space-y-4">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ochreLight text-terracotta text-xs font-bold uppercase tracking-wider">
+          <i data-lucide="chef-hat" class="w-3.5 h-3.5"></i>
+          Saber Fazer Artesanal
+        </span>
+        <h1 class="font-editorial text-3xl sm:text-4xl font-extrabold text-charcoal">
+          Como é feita a carne de sol em Carlos Chagas, MG
+        </h1>
+        <p class="text-warmGray text-base sm:text-lg leading-relaxed">
+          Apesar do nome, a verdadeira carne de sol produzida nos açougues de <strong>Carlos Chagas, MG</strong> não fica exposta diretamente ao sol forte. Ela passa por um processo técnico de <strong>salga leve e desidratação parcial à sombra ventilada</strong>, o que forma uma película protetora por fora e mantém a umidade e a maciez por dentro.
+        </p>
+      </article>
+
+      <!-- Passo a Passo + Foto do Preparo -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+        <!-- Etapas do Processo -->
+        <div class="lg:col-span-7 space-y-4">
+          <article class="bg-white p-6 rounded-2xl border border-ochre/25 shadow-sm flex gap-4">
+            <div class="w-11 h-11 rounded-xl bg-terracotta text-white flex items-center justify-center shrink-0">
+              <i data-lucide="scissors" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h2 class="font-bold text-lg text-charcoal">Escolha do Corte e Manteação</h2>
+              <p class="text-sm text-warmGray mt-1 leading-relaxed">
+                Utilizam-se cortes bovinos macios e de primeira qualidade, como <strong>coxão mole, chã de fora, contrafilé ou patinho</strong>. O açougueiro limpa o excesso de nervos e abre a peça em mantas uniformes de <strong>3 a 5 centímetros</strong> de espessura no sentido das fibras.
+              </p>
+            </div>
+          </article>
+
+          <article class="bg-white p-6 rounded-2xl border border-ochre/25 shadow-sm flex gap-4">
+            <div class="w-11 h-11 rounded-xl bg-terracotta text-white flex items-center justify-center shrink-0">
+              <i data-lucide="scale" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h2 class="font-bold text-lg text-charcoal">Salga na Medida Certa (5% a 6%)</h2>
+              <p class="text-sm text-warmGray mt-1 leading-relaxed">
+                Esfrega-se sal refinado ou fino por toda a superfície das mantas na proporção média de <strong>5% a 6% do peso da carne</strong> (cerca de 50g a 60g de sal por quilo). Esse equilíbrio garante sabor sem precisar dessalgar por horas.
+              </p>
+            </div>
+          </article>
+
+          <article class="bg-white p-6 rounded-2xl border border-ochre/25 shadow-sm flex gap-4">
+            <div class="w-11 h-11 rounded-xl bg-terracotta text-white flex items-center justify-center shrink-0">
+              <i data-lucide="clock" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h2 class="font-bold text-lg text-charcoal">Descanso e Cura (4 a 12 horas)</h2>
+              <p class="text-sm text-warmGray mt-1 leading-relaxed">
+                As peças salgadas descansam empilhadas em recipientes higienizados por <strong>4 a 12 horas</strong>. Nesse período, o sal penetra nas fibras musculares e extrai naturalmente parte da água livre da carne.
+              </p>
+            </div>
+          </article>
+
+          <article class="bg-white p-6 rounded-2xl border border-ochre/25 shadow-sm flex gap-4">
+            <div class="w-11 h-11 rounded-xl bg-terracotta text-white flex items-center justify-center shrink-0">
+              <i data-lucide="wind" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h2 class="font-bold text-lg text-charcoal">Secagem Ventilada (12 a 24 horas)</h2>
+              <p class="text-sm text-warmGray mt-1 leading-relaxed">
+                Por fim, as mantas são penduradas em ganchos em ambiente coberto, protegido de insetos e bem arejado por <strong>12 a 24 horas</strong>, adquirindo sua cor avermelhada-escura característica e textura firme por fora.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Coluna Direita: Foto #2 + Tabela Comparativa -->
+        <div class="lg:col-span-5 space-y-6">
+          <figure class="bg-white p-4 rounded-2xl border border-ochre/25 shadow-sm space-y-3">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-terracotta">
+              <span>Imagem Explicativa · Como é feita</span>
+            </div>
+            <div class="relative rounded-xl overflow-hidden bg-parchmentDark border border-ochre/30 shadow-sm aspect-[4/3] w-full flex items-center justify-center group">
+              <img id="preview-photo-2" src="foto2.jpg" alt="Carne de sol sendo salgada em açougue de Carlos Chagas, MG" class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1603048297172-c92544798d5a?auto=format&fit=crop&w=900&q=80';" />
+            </div>
+            <figcaption class="text-xs text-warmGray italic leading-snug">
+              <strong>Explicação da imagem:</strong> <span id="caption-photo-2">Carne de sol sendo salgada e preparada artesanalmente em açougue de Carlos Chagas, MG — detalhe do corte em manta e salga leve (5% a 6%) para manter a maciez.</span>
+            </figcaption>
+          </figure>
+
+          <!-- Tabela Comparativa: Carne de Sol x Charque -->
+          <div class="bg-white p-5 rounded-2xl border border-ochre/25 shadow-sm">
+            <h3 class="font-editorial font-bold text-lg text-charcoal mb-3">
+              Não confunda: Carne de Sol × Charque
+            </h3>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left text-xs border-collapse">
+                <thead>
+                  <tr class="border-b border-ochre/30 text-terracotta">
+                    <th class="py-2 pr-2 font-bold">Característica</th>
+                    <th class="py-2 px-2 font-bold">Carne de Sol</th>
+                    <th class="py-2 pl-2 font-bold">Charque / Carne-Seca</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-ochre/15 text-warmGray">
+                  <tr>
+                    <td class="py-2 pr-2 font-semibold text-charcoal">Quantidade de sal</td>
+                    <td class="py-2 px-2 text-terracotta font-medium">Leve (5% a 6%)</td>
+                    <td class="py-2 pl-2">Alta (15% ou mais)</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2 pr-2 font-semibold text-charcoal">Tempo de cura</td>
+                    <td class="py-2 px-2">Curto (1 a 2 dias)</td>
+                    <td class="py-2 pl-2">Longo (vários dias ao sol)</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2 pr-2 font-semibold text-charcoal">Textura</td>
+                    <td class="py-2 px-2">Macia e úmida por dentro</td>
+                    <td class="py-2 pl-2">Rígida e bem seca</td>
+                  </tr>
+                  <tr>
+                    <td class="py-2 pr-2 font-semibold text-charcoal">Dessalga</td>
+                    <td class="py-2 px-2">Rápida ou direto na chapa</td>
+                    <td class="py-2 pl-2">Exige horas de molho</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bloco da Entrevista Própria -->
+      <article class="bg-terracotta text-parchment rounded-2xl p-6 sm:p-8 shadow-md relative overflow-hidden">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+          <div class="flex items-center gap-2">
+            <span class="px-3 py-1 rounded-full bg-ochre text-charcoal text-xs font-extrabold uppercase tracking-wider">
+              Entrevista Local · Voz de Quem Faz
+            </span>
+          </div>
+          <button type="button" onclick="toggleStudentModal()" class="self-start sm:self-auto inline-flex items-center gap-1.5 bg-white/15 hover:bg-white/25 text-white text-xs font-semibold px-3 py-1.5 rounded-lg transition cursor-pointer">
+            <i data-lucide="edit-2" class="w-3.5 h-3.5"></i>
+            <span>Editar Nome e Fala do Entrevistado</span>
+          </button>
+        </div>
+
+        <blockquote class="space-y-4">
+          <p id="display-interview-quote" class="font-editorial italic text-xl sm:text-2xl leading-relaxed text-white">
+            “O segredo da boa carne de sol aqui em Carlos Chagas é escolher uma peça fresca do gado da nossa região, abrir a manta na espessura certa e não exagerar no sal. Quando vai pra chapa com manteiga, ela derrete na boca.”
+          </p>
+          <footer class="flex items-center gap-3 pt-2 border-t border-white/20">
+            <div class="w-10 h-10 rounded-full bg-ochre text-charcoal font-bold flex items-center justify-center shrink-0">
+              <i data-lucide="mic" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <div id="display-interview-name" class="font-bold text-ochreLight text-base">
+                Sr. José Carlos (Exemplo — clique em Editar para colocar o nome real)
+              </div>
+              <div id="display-interview-role" class="text-xs text-parchment/85">
+                Açougueiro local · Carlos Chagas, MG (Autorizado em 07/12/2026)
+              </div>
+            </div>
+          </footer>
+        </blockquote>
+      </article>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- PÁGINA 4: ONDE ENCONTRAR                                  -->
+    <!-- ========================================================= -->
+    <section id="page-onde-encontrar" aria-label="Onde encontrar" class="page-section hidden fade-in space-y-8">
+
+      <article class="bg-white rounded-2xl p-6 sm:p-8 border border-ochre/25 shadow-sm space-y-3">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ochreLight text-terracotta text-xs font-bold uppercase tracking-wider">
+          <i data-lucide="navigation" class="w-3.5 h-3.5"></i>
+          Roteiro Gastronômico Local
+        </span>
+        <h1 class="font-editorial text-3xl sm:text-4xl font-extrabold text-charcoal">
+          Onde encontrar carne de sol e pontos tradicionais em Carlos Chagas, MG
+        </h1>
+        <p class="text-warmGray text-base sm:text-lg leading-relaxed">
+          Seja para comprar a peça fresca para o churrasco de domingo ou para saborear refeições e encontros na cidade, confira estabelecimentos e pontos de referência de <strong>Carlos Chagas, MG</strong>.
+        </p>
+      </article>
+
+      <!-- Cards dos Estabelecimentos -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Local 1 -->
+        <article class="bg-white rounded-2xl p-6 border border-ochre/25 shadow-sm flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 rounded bg-terracotta/10 text-terracotta text-xs font-bold">Açougue Tradicional</span>
+              <span class="text-xs text-warmGray font-medium">Centro</span>
+            </div>
+            <h2 class="font-editorial text-xl font-bold text-charcoal">Açougue Carnes Reis</h2>
+            <p class="text-sm text-warmGray leading-relaxed">
+              Referência no comércio de carnes frescas em Carlos Chagas, oferecendo cortes preparados artesanalmente para o dia a dia e encomendas.
+            </p>
+            <div class="pt-2 flex items-start gap-2 text-sm text-charcoal">
+              <i data-lucide="map-pin" class="w-4 h-4 text-terracotta shrink-0 mt-0.5"></i>
+              <span>Rua Marechal Deodoro, loja 18, Centro – Carlos Chagas, MG</span>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Rua+Marechal+Deodoro+18+Carlos+Chagas+MG" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-parchment hover:bg-parchmentDark text-terracotta font-semibold text-sm py-2.5 px-4 rounded-xl border border-ochre/30 transition">
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+            <span>Abrir no Google Maps</span>
+          </a>
+        </article>
+
+        <!-- Local 2 -->
+        <article class="bg-white rounded-2xl p-6 border border-ochre/25 shadow-sm flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 rounded bg-terracotta/10 text-terracotta text-xs font-bold">Açougue & Casa de Carnes</span>
+              <span class="text-xs text-warmGray font-medium">Centro</span>
+            </div>
+            <h2 class="font-editorial text-xl font-bold text-charcoal">Açougue Recanto</h2>
+            <p class="text-sm text-warmGray leading-relaxed">
+              Ponto tradicional na região central de Carlos Chagas, conhecido pela seleção de cortes bovinos do Vale do Mucuri e carne de sol na medida certa.
+            </p>
+            <div class="pt-2 flex items-start gap-2 text-sm text-charcoal">
+              <i data-lucide="map-pin" class="w-4 h-4 text-terracotta shrink-0 mt-0.5"></i>
+              <span>Rua Presidente Bernardes, Centro – Carlos Chagas, MG</span>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Rua+Presidente+Bernardes+Carlos+Chagas+MG" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-parchment hover:bg-parchmentDark text-terracotta font-semibold text-sm py-2.5 px-4 rounded-xl border border-ochre/30 transition">
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+            <span>Abrir no Google Maps</span>
+          </a>
+        </article>
+
+        <!-- Local 3 -->
+        <article class="bg-white rounded-2xl p-6 border border-ochre/25 shadow-sm flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 rounded bg-ochreLight text-terracotta text-xs font-bold">Restaurante Típico</span>
+              <span class="text-xs text-warmGray font-medium">Rodovia BR-418</span>
+            </div>
+            <h2 class="font-editorial text-xl font-bold text-charcoal">Bar e Restaurante Coelho</h2>
+            <p class="text-sm text-warmGray leading-relaxed">
+              Parada tradicional para moradores e viajantes que passam por Carlos Chagas, servindo pratos típicos mineiros com carne de sol acebolada e mandioca.
+            </p>
+            <div class="pt-2 flex items-start gap-2 text-sm text-charcoal">
+              <i data-lucide="map-pin" class="w-4 h-4 text-terracotta shrink-0 mt-0.5"></i>
+              <span>Rodovia BR-418, Km 100, Zona Rural – Carlos Chagas, MG</span>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=BR+418+Km+100+Carlos+Chagas+MG" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-parchment hover:bg-parchmentDark text-terracotta font-semibold text-sm py-2.5 px-4 rounded-xl border border-ochre/30 transition">
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+            <span>Abrir no Google Maps</span>
+          </a>
+        </article>
+
+        <!-- Local 4 -->
+        <article class="bg-white rounded-2xl p-6 border border-ochre/25 shadow-sm flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 rounded bg-ochreLight text-terracotta text-xs font-bold">Bar · Referência Local</span>
+              <span class="text-xs text-warmGray font-medium">4,8 ★ (118) · R$ 20–120</span>
+            </div>
+            <h2 class="font-editorial text-xl font-bold text-charcoal">Bar Do Tião Brandão (Ki Bacana)</h2>
+            <p class="text-sm text-warmGray leading-relaxed">
+              Ponto conhecido de convivência e refeição no local em Carlos Chagas, integrante da memória social e gastronômica da cidade.
+            </p>
+            <div class="pt-2 flex items-start gap-2 text-sm text-charcoal">
+              <i data-lucide="map-pin" class="w-4 h-4 text-terracotta shrink-0 mt-0.5"></i>
+              <span>R. Joaquim Murtinho, 154 · Refeição no local – Carlos Chagas, MG</span>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Rua+Joaquim+Murtinho+154+Carlos+Chagas+MG" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-parchment hover:bg-parchmentDark text-terracotta font-semibold text-sm py-2.5 px-4 rounded-xl border border-ochre/30 transition">
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+            <span>Abrir no Google Maps</span>
+          </a>
+        </article>
+
+        <!-- Local 5 -->
+        <article class="bg-white rounded-2xl p-6 border border-ochre/25 shadow-sm flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 rounded bg-ochreLight text-terracotta text-xs font-bold">Pizza e Restaurante</span>
+              <span class="text-xs text-warmGray font-medium">4,2 ★ (198) · R$ 40–60</span>
+            </div>
+            <h2 class="font-editorial text-xl font-bold text-charcoal">Dainner Pizzaria e Restaurante</h2>
+            <p class="text-sm text-warmGray leading-relaxed">
+              Estabelecimento tradicional em Carlos Chagas com atendimento para refeição no local e para viagem, presente no dia a dia gastronômico do município.
+            </p>
+            <div class="pt-2 flex items-start gap-2 text-sm text-charcoal">
+              <i data-lucide="map-pin" class="w-4 h-4 text-terracotta shrink-0 mt-0.5"></i>
+              <span>Av. Cap. João Pinto, 10 · Refeição no local e Para viagem – Carlos Chagas, MG</span>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Av+Cap+Joao+Pinto+10+Carlos+Chagas+MG" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-parchment hover:bg-parchmentDark text-terracotta font-semibold text-sm py-2.5 px-4 rounded-xl border border-ochre/30 transition">
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+            <span>Abrir no Google Maps</span>
+          </a>
+        </article>
+
+        <!-- Local 6 -->
+        <article class="bg-white rounded-2xl p-6 border border-ochre/25 shadow-sm flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="px-2.5 py-0.5 rounded bg-ochreLight text-terracotta text-xs font-bold">Feira Livre & Produtores</span>
+              <span class="text-xs text-warmGray font-medium">Centro</span>
+            </div>
+            <h2 class="font-editorial text-xl font-bold text-charcoal">Feira Livre Municipal de Carlos Chagas</h2>
+            <p class="text-sm text-warmGray leading-relaxed">
+              Encontro de produtores rurais e feirantes no centro da cidade, ideal para encontrar produtos artesanais, mandioca fresca, requeijão e carne de sol caseira.
+            </p>
+            <div class="pt-2 flex items-start gap-2 text-sm text-charcoal">
+              <i data-lucide="map-pin" class="w-4 h-4 text-terracotta shrink-0 mt-0.5"></i>
+              <span>Região Central – Carlos Chagas, MG (Aos fins de semana)</span>
+            </div>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Centro+Carlos+Chagas+MG" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-parchment hover:bg-parchmentDark text-terracotta font-semibold text-sm py-2.5 px-4 rounded-xl border border-ochre/30 transition">
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+            <span>Abrir no Google Maps</span>
+          </a>
+        </article>
+
+      </div>
+
+      <!-- Foto #3 + Cartão Interativo de Localização -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <figure class="lg:col-span-5 bg-white p-4 rounded-2xl border border-ochre/25 shadow-sm flex flex-col justify-between space-y-3">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-terracotta">
+            <span>Imagem Explicativa · Onde encontrar</span>
+          </div>
+          <div class="relative rounded-xl overflow-hidden bg-parchmentDark border border-ochre/30 shadow-sm aspect-[4/3] w-full flex items-center justify-center group">
+            <img id="preview-photo-3" src="foto3.jpg" alt="Carne de sol pronta para venda e consumo em Carlos Chagas, MG" class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=80';" />
+          </div>
+          <figcaption class="text-xs text-warmGray italic leading-snug">
+            <strong>Explicação da imagem:</strong> <span id="caption-photo-3">Peça de carne de sol fresca exposta no comércio tradicional de Carlos Chagas, MG, pronta para compra ou preparo na chapa com mandioca.</span>
+          </figcaption>
+        </figure>
+
+        <!-- Cartão Interativo de Localização Regional -->
+        <aside class="lg:col-span-7 bg-white p-6 rounded-2xl border border-ochre/25 shadow-sm flex flex-col justify-between space-y-5">
+          <div class="space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ochreLight text-terracotta text-xs font-bold uppercase tracking-wider">
+                <i data-lucide="compass" class="w-3.5 h-3.5"></i>
+                Localização · Vale do Mucuri, MG
+              </span>
+              <span class="text-xs font-mono text-warmGray">17° 42' 10" S · 40° 45' 57" O</span>
+            </div>
+
+            <h2 class="font-editorial text-2xl font-bold text-charcoal">
+              Como chegar a Carlos Chagas, MG
+            </h2>
+
+            <p class="text-sm text-warmGray leading-relaxed">
+              Localizada no nordeste de Minas Gerais, no coração do <strong>Vale do Mucuri</strong>, a cidade de <strong>Carlos Chagas, MG</strong> tem acesso principal pela rodovia <strong>BR-418</strong> (que liga Teófilo Otoni ao litoral sul da Bahia) e pela <strong>MG-409</strong>.
+            </p>
+          </div>
+
+          <!-- Mapa Esquemático SVG do Vale do Mucuri + Rotas -->
+          <div class="bg-parchment rounded-xl p-4 border border-ochre/25 space-y-3">
+            <div class="flex items-center justify-between text-xs font-semibold text-charcoal">
+              <span>Rota Gastronômica da Carne de Sol</span>
+              <span class="text-terracotta">Carlos Chagas · Minas Gerais</span>
+            </div>
+            <svg class="w-full h-28" viewBox="0 0 420 100" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mapa esquemático da rota até Carlos Chagas pela BR-418">
+              <rect width="420" height="100" rx="10" fill="#F0EAE0"/>
+              <path d="M25 72 Q 130 30, 210 52 T 395 34" stroke="#B45309" stroke-width="3" stroke-dasharray="6 4"/>
+              <circle cx="42" cy="66" r="5" fill="#57534E"/>
+              <text x="20" y="86" fill="#57534E" font-size="10" font-family="Inter, sans-serif">Teófilo Otoni</text>
+              <circle cx="210" cy="52" r="9" fill="#7C2D12"/>
+              <circle cx="210" cy="52" r="14" stroke="#7C2D12" stroke-opacity="0.3" stroke-width="2"/>
+              <text x="162" y="28" fill="#7C2D12" font-size="11" font-weight="bold" font-family="Inter, sans-serif">Carlos Chagas, MG</text>
+              <text x="172" y="78" fill="#57534E" font-size="9" font-family="Inter, sans-serif">BR-418 · Vale do Mucuri</text>
+              <circle cx="380" cy="36" r="5" fill="#57534E"/>
+              <text x="330" y="55" fill="#57534E" font-size="10" font-family="Inter, sans-serif">Nanuque / BA</text>
+            </svg>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3 pt-1">
+            <a href="https://www.google.com/maps/place/Carlos+Chagas,+MG" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 bg-terracotta hover:bg-terracottaDark text-white font-semibold text-sm py-3 px-4 rounded-xl transition shadow-sm">
+              <i data-lucide="map-pin" class="w-4 h-4"></i>
+              <span>Explorar Carlos Chagas no Google Maps</span>
+            </a>
+            <a href="https://www.google.com/maps/search/acougue+e+restaurante+Carlos+Chagas+MG" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 bg-parchment hover:bg-parchmentDark text-charcoal border border-ochre/40 font-semibold text-sm py-3 px-4 rounded-xl transition">
+              <i data-lucide="search" class="w-4 h-4 text-terracotta"></i>
+              <span>Ver Açougues e Restaurantes no Mapa</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- PÁGINA 5: FONTES                                          -->
+    <!-- ========================================================= -->
+    <section id="page-fontes" aria-label="Fontes" class="page-section hidden fade-in space-y-8">
+
+      <article class="bg-white rounded-2xl p-6 sm:p-8 border border-ochre/25 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div class="lg:col-span-7 space-y-3">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ochreLight text-terracotta text-xs font-bold uppercase tracking-wider">
+            <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
+            Pesquisa Documental & Créditos
+          </span>
+          <h1 class="font-editorial text-3xl sm:text-4xl font-extrabold text-charcoal">
+            Fontes de pesquisa sobre a carne de sol de Carlos Chagas, MG
+          </h1>
+          <p class="text-warmGray text-base leading-relaxed">
+            Todas as informações sobre patrimônio cultural, impacto econômico e turístico, referências externas, pontos locais e preparo da <strong>carne de sol em Carlos Chagas, MG</strong> reunidas neste site vêm de pesquisas em veículos de comunicação, plataformas regionais, dados oficiais e entrevistas locais.
+          </p>
+        </div>
+
+        <!-- Foto #4 na Página de Fontes -->
+        <figure class="lg:col-span-5 bg-parchment p-3.5 rounded-2xl border border-ochre/30 shadow-xs space-y-2.5">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-terracotta">
+            <span>Imagem Explicativa · Fontes</span>
+          </div>
+          <div class="relative rounded-xl overflow-hidden bg-parchmentDark border border-ochre/30 aspect-[4/3] w-full flex items-center justify-center group">
+            <img id="preview-photo-4" src="foto4.jpg" alt="Registro fotográfico da carne de sol artesanal em Carlos Chagas, MG" class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=900&q=80';" />
+          </div>
+          <figcaption class="text-xs text-warmGray italic leading-snug">
+            <strong>Explicação da imagem:</strong> <span id="caption-photo-4">Amostra da carne de sol tradicional produzida em Carlos Chagas, MG, estudada nesta pesquisa escolar com apoio de açougueiros locais.</span>
+          </figcaption>
+        </figure>
+      </article>
+
+      <!-- Lista de Referências -->
+      <article class="bg-white rounded-2xl p-6 sm:p-8 border border-ochre/25 shadow-sm space-y-5">
+        <h2 class="font-editorial text-2xl font-bold text-charcoal border-b border-ochre/20 pb-3">
+          Referências Bibliográficas, Pesquisas e Sites Consultados
+        </h2>
+
+        <ul class="space-y-4 text-sm text-charcoal leading-relaxed">
+          <li class="p-3.5 rounded-xl bg-parchment border border-ochre/15">
+            <strong>SEBRAE MINAS (ASN MG).</strong> Pedal da Carne de Sol movimenta a Rota Bahia-Minas em Carlos Chagas / Pedal da Carne de Sol tem data marcada. Disponível em: <a href="https://mg.agenciasebrae.com.br/cultura-empreendedora/pedal-da-carne-de-sol-movimenta-a-rota-bahia-minas-neste-domingo-17-5-inscricoes-ainda-estao-abertas/" target="_blank" rel="noopener noreferrer" class="text-terracotta underline break-all">https://mg.agenciasebrae.com.br/cultura-empreendedora/pedal-da-carne-de-sol-movimenta-a-rota-bahia-minas-neste-domingo-17-5-inscricoes-ainda-estao-abertas/</a>. Acesso em: 08 dez. 2026.
+          </li>
+          <li class="p-3.5 rounded-xl bg-parchment border border-ochre/15">
+            <strong>INTER TV NOTÍCIA / GLOBOPLAY.</strong> Pedal da Carne de Sol é realizado em Carlos Chagas (Rota Minas-Bahia). Disponível em: <a href="https://globoplay.globo.com/v/12609421/" target="_blank" rel="noopener noreferrer" class="text-terracotta underline break-all">https://globoplay.globo.com/v/12609421/</a>. Acesso em: 08 dez. 2026.
+          </li>
+          <li class="p-3.5 rounded-xl bg-parchment border border-ochre/15">
+            <strong>ROTA BAHIA-MINAS & EVENTOS REGIONAIS.</strong> Referências territoriais e de eventos em Carlos Chagas, MG (Pedal da Carne de Sol / Sympla / Fotop). Disponível em: <a href="https://www.rotabahiaminas.com.br/pote-teofilootoni" target="_blank" rel="noopener noreferrer" class="text-terracotta underline break-all">https://www.rotabahiaminas.com.br/pote-teofilootoni</a>. Acesso em: 08 dez. 2026.
+          </li>
+          <li class="p-3.5 rounded-xl bg-parchment border border-ochre/15">
+            <strong>IBGE – INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA.</strong> IBGE Cidades: Panorama de Carlos Chagas - MG (População, Área Territorial e Pesquisa da Pecuária Municipal). Disponível em: <a href="https://cidades.ibge.gov.br/brasil/mg/carlos-chagas/panorama" target="_blank" rel="noopener noreferrer" class="text-terracotta underline break-all">https://cidades.ibge.gov.br/brasil/mg/carlos-chagas/panorama</a>. Acesso em: 26 nov. 2026.
+          </li>
+          <li class="p-3.5 rounded-xl bg-parchment border border-ochre/15">
+            <strong>PREFEITURA MUNICIPAL DE CARLOS CHAGAS.</strong> História, cultura e turismo do município de Carlos Chagas - MG. Disponível em: <a href="https://www.carloschagas.mg.gov.br/" target="_blank" rel="noopener noreferrer" class="text-terracotta underline break-all">https://www.carloschagas.mg.gov.br/</a>. Acesso em: 26 nov. 2026.
+          </li>
+          <li class="p-3.5 rounded-xl bg-parchment border border-ochre/15">
+            <strong>UFLA – UNIVERSIDADE FEDERAL DE LAVRAS.</strong> Carnes salgadas e desidratadas: processo de fabricação da carne de sol. Disponível em: <a href="https://sip.prg.ufla.br/" target="_blank" rel="noopener noreferrer" class="text-terracotta underline break-all">https://sip.prg.ufla.br/</a>. Acesso em: 26 nov. 2026.
+          </li>
+          <li class="p-3.5 rounded-xl bg-parchment border border-ochre/15">
+            <strong>WIKIPÉDIA.</strong> Carlos Chagas (Minas Gerais): História e Agropecuária do Vale do Mucuri. Disponível em: <a href="https://pt.wikipedia.org/wiki/Carlos_Chagas_(Minas_Gerais)" target="_blank" rel="noopener noreferrer" class="text-terracotta underline break-all">https://pt.wikipedia.org/wiki/Carlos_Chagas_(Minas_Gerais)</a>. Acesso em: 26 nov. 2026.
+          </li>
+        </ul>
+      </article>
+
+      <!-- Entrevistados e Autoria das Fotos -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="bg-white rounded-2xl p-6 border border-ochre/25 shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <h2 class="font-editorial text-xl font-bold text-charcoal">Entrevistados Locais</h2>
+            <button type="button" onclick="toggleStudentModal()" class="text-xs text-terracotta font-semibold hover:underline cursor-pointer">
+              Editar
+            </button>
+          </div>
+          <p class="text-sm text-warmGray leading-relaxed">
+            Agradecemos aos trabalhadores e comerciantes de <strong>Carlos Chagas, MG</strong> que concederam entrevista e autorizaram o registro fotográfico para este trabalho escolar:
+          </p>
+          <div class="p-4 rounded-xl bg-ochreLight/50 border border-ochre/30 text-sm text-charcoal space-y-1">
+            <div id="fontes-interview-name" class="font-bold text-terracotta">
+              Sr. José Carlos (Exemplo — clique em Editar para colocar o nome real)
+            </div>
+            <div id="fontes-interview-role" class="text-warmGray">
+              Açougueiro local · Carlos Chagas, MG (Autorizado em 07/12/2026)
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-white rounded-2xl p-6 border border-ochre/25 shadow-sm space-y-3">
+          <h2 class="font-editorial text-xl font-bold text-charcoal">Ficha Técnica do Projeto</h2>
+          <ul class="text-sm text-warmGray space-y-2">
+            <li><strong class="text-charcoal">Escola:</strong> Escola Estadual Dr. João Beraldo</li>
+            <li><strong class="text-charcoal">Turma:</strong> 3º Ano do Ensino Médio</li>
+            <li><strong class="text-charcoal">Professor Orientador:</strong> Prof. André Gomes</li>
+            <li><strong class="text-charcoal">Município:</strong> Carlos Chagas, Minas Gerais</li>
+            <li><strong class="text-charcoal">Imagens:</strong> Fotografias próprias registradas pelos alunos com autorização prévia dos estabelecimentos locais.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé Padronizado com Logo da Escola e Link do Instagram do Desenvolvedor -->
+  <footer class="wood-footer text-parchment/90 py-8 px-4 sm:px-6 border-t-2 border-ochre/40 mt-12">
+    <div class="max-w-6xl mx-auto space-y-6">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+
+        <!-- Logo Oficial / Institucional da Escola -->
+        <div class="md:col-span-6 flex items-center gap-4 bg-white/5 p-4 rounded-2xl border border-white/10 min-w-0">
+          <img id="school-logo-img" src="logo-escola.png" alt="Logo da E. E. Doutor João Beraldo" class="w-24 h-16 rounded-xl object-contain bg-white p-1.5 shrink-0 hidden" onload="this.classList.remove('hidden'); document.getElementById('school-logo-svg').classList.add('hidden');" onerror="this.classList.add('hidden'); document.getElementById('school-logo-svg').classList.remove('hidden');" />
+          <div id="school-logo-svg" class="w-28 h-20 rounded-xl bg-white px-2 py-1 flex items-center justify-center shrink-0 shadow-sm overflow-hidden" aria-label="Logo da E. E. Doutor João Beraldo">
+            <svg class="w-full h-full" viewBox="0 0 220 140" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="E. E. Doutor João Beraldo">
+              <!-- Livro aberto inferior -->
+              <polygon points="56,96 112,85 112,105 56,114" fill="#F97316" stroke="#18181B" stroke-width="2.2" stroke-linejoin="round"/>
+              <polygon points="112,85 168,93 168,112 112,105" fill="#EA580C" stroke="#18181B" stroke-width="2.2" stroke-linejoin="round"/>
+              <polygon points="60,94 112,84 112,99 60,108" fill="#FFFBEB" stroke="#18181B" stroke-width="1.6" stroke-linejoin="round"/>
+              <polygon points="112,84 164,92 164,106 112,99" fill="#FEF3C7" stroke="#18181B" stroke-width="1.6" stroke-linejoin="round"/>
+              <!-- Marcador preto do livro -->
+              <path d="M147 103V120L152 116L157 120V104" fill="#111827" stroke="#111827" stroke-width="1.4" stroke-linejoin="round"/>
+
+              <!-- Globo terrestre -->
+              <circle cx="112" cy="65" r="22" fill="#2563EB" stroke="#111827" stroke-width="2.2"/>
+              <ellipse cx="112" cy="65" rx="10.5" ry="22" stroke="#111827" stroke-width="1.5"/>
+              <line x1="90" y1="65" x2="134" y2="65" stroke="#111827" stroke-width="1.5"/>
+              <path d="M93 56C100 58 124 58 131 56" stroke="#111827" stroke-width="1.4"/>
+              <path d="M94 74C102 72 122 72 130 74" stroke="#111827" stroke-width="1.4"/>
+              <!-- Continente / massa verde no globo -->
+              <path d="M116 59C120 58 126 60 127 64C128 67 124 70 120 69C116 68 114 62 116 59Z" fill="#16A34A" stroke="#111827" stroke-width="1.5"/>
+
+              <!-- Capelo de formatura -->
+              <polygon points="112,25 141,34 112,43 83,34" fill="#1F2937" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M97 39V45C97 47.5 127 47.5 127 45V39" fill="#111827" stroke="#111827" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M89 36L86 49" stroke="#111827" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="86" cy="50" r="2.2" fill="#111827"/>
+
+              <!-- Letra J estilizada -->
+              <path d="M18 88C30 91 44 89 51 79C55 73 56 63 56 46V21H78V68C78 83 70 93 54 97C40 100 25 98 14 94L18 88Z" fill="#1D4ED8" stroke="#111827" stroke-width="2.2" stroke-linejoin="round"/>
+
+              <!-- Texto E. E. DOUTOR -->
+              <text x="132" y="25" fill="#1D4ED8" stroke="#111827" stroke-width="0.6" font-size="11.5" font-weight="900" font-style="italic" font-family="Arial Black, Impact, sans-serif">E. E. DOUTOR</text>
+
+              <!-- Texto ÃO ao lado do globo -->
+              <path d="M142 42C146 39 150 39 154 41C158 43 161 42 164 40" stroke="#111827" stroke-width="2.4" stroke-linecap="round"/>
+              <text x="131" y="76" fill="#1D4ED8" stroke="#111827" stroke-width="1.3" font-size="32" font-weight="900" font-style="italic" font-family="Arial Black, Impact, sans-serif">ÃO</text>
+
+              <!-- Texto BERALDO -->
+              <text x="18" y="131" fill="#1D4ED8" stroke="#111827" stroke-width="1.4" font-size="29" font-weight="900" font-style="italic" letter-spacing="1" font-family="Arial Black, Impact, sans-serif">BERALDO</text>
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <p class="font-editorial font-bold text-white text-base leading-tight">
+              E. E. Doutor João Beraldo
+            </p>
+            <p class="text-xs text-parchment/75 mt-1 leading-relaxed">
+              3º Ano do Ensino Médio · Prof. André Gomes<br />
+              Carlos Chagas, MG
+            </p>
+          </div>
+        </div>
+
+        <!-- Navegação Rápida das 5 Páginas -->
+        <nav aria-label="Links do rodapé" class="md:col-span-2 flex flex-wrap md:flex-col gap-1.5 text-xs sm:text-sm">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-ochreLight mb-0.5 w-full">Páginas</span>
+          <a href="#inicio" onclick="switchPage('inicio'); return false;" class="hover:text-ochreLight transition">Início</a>
+          <a href="#historia-cultura" onclick="switchPage('historia-cultura'); return false;" class="hover:text-ochreLight transition">História e Cultura</a>
+          <a href="#como-e-feita" onclick="switchPage('como-e-feita'); return false;" class="hover:text-ochreLight transition">Como é feita</a>
+          <a href="#onde-encontrar" onclick="switchPage('onde-encontrar'); return false;" class="hover:text-ochreLight transition">Onde encontrar</a>
+          <a href="#fontes" onclick="switchPage('fontes'); return false;" class="hover:text-ochreLight transition">Fontes</a>
+        </nav>
+
+        <!-- Destaque do Desenvolvedor com Link para o Instagram -->
+        <div class="md:col-span-4 bg-gradient-to-br from-terracotta/45 to-ochre/25 p-4 rounded-2xl border border-ochreLight/35 space-y-2 min-w-0">
+          <span class="inline-block text-[10px] font-extrabold uppercase tracking-widest text-ochreLight">
+            Desenvolvido por
+          </span>
+          <p id="footer-dev-name" class="font-editorial font-bold text-lg text-white leading-snug">
+            José Carlos Silva Moreira
+          </p>
+          <a id="footer-dev-instagram-link" href="https://www.instagram.com/jos_zin_12/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white text-charcoal hover:bg-ochreLight font-semibold text-xs sm:text-sm px-3.5 py-2 rounded-xl transition shadow-xs">
+            <i data-lucide="instagram" class="w-4 h-4 text-terracotta"></i>
+            <span id="footer-dev-instagram-label">@jos_zin_12</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5 text-warmGray"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <div class="pt-4 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-parchment/65">
+        <span>Carne de sol em Carlos Chagas, MG · Vale do Mucuri</span>
+        <span>Projeto Escolar · Todos os direitos reservados</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de Personalização para o Aluno -->
+  <div id="student-modal" class="fixed inset-0 bg-charcoal/70 backdrop-blur-xs z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-xl border border-ochre/30 space-y-5 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-ochre/20 pb-3">
+        <h3 class="font-editorial text-xl font-bold text-charcoal">
+          Personalizar Trabalho do Aluno
+        </h3>
+        <button type="button" onclick="toggleStudentModal()" class="p-1.5 rounded-lg hover:bg-parchmentDark text-warmGray cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <p class="text-xs text-warmGray leading-relaxed">
+        Preencha abaixo os dados da entrevista, legendas das fotos e seu <strong>nome + link do Instagram</strong> no rodapé.
+      </p>
+
+      <div class="space-y-4">
+        <div class="p-3.5 rounded-xl bg-parchment border border-ochre/25 space-y-3">
+          <span class="block text-xs font-bold text-terracotta uppercase">Desenvolvedor do Site (Rodapé)</span>
+          <div>
+            <label class="block text-xs font-bold text-charcoal uppercase mb-1">Seu Nome Completo</label>
+            <input id="input-dev-name" type="text" placeholder="Ex.: José Carlos Silva Moreira" class="w-full px-3.5 py-2 rounded-xl border border-ochre/40 text-sm focus:outline-none focus:border-terracotta bg-white" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-charcoal uppercase mb-1">Seu @ no Instagram</label>
+              <input id="input-dev-ig-handle" type="text" placeholder="@jos_zin_12" class="w-full px-3.5 py-2 rounded-xl border border-ochre/40 text-sm focus:outline-none focus:border-terracotta bg-white" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-charcoal uppercase mb-1">Link do Instagram</label>
+              <input id="input-dev-ig-url" type="url" placeholder="https://www.instagram.com/jos_zin_12/" class="w-full px-3.5 py-2 rounded-xl border border-ochre/40 text-sm focus:outline-none focus:border-terracotta bg-white" />
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-charcoal uppercase mb-1">Nome do Entrevistado(a)</label>
+          <input id="input-interview-name" type="text" placeholder="Ex.: Sr. João Silva" class="w-full px-3.5 py-2 rounded-xl border border-ochre/40 text-sm focus:outline-none focus:border-terracotta" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-charcoal uppercase mb-1">Estabelecimento / Função</label>
+            <input id="input-interview-role" type="text" placeholder="Ex.: Açougueiro no Açougue Carnes Reis" class="w-full px-3.5 py-2 rounded-xl border border-ochre/40 text-sm focus:outline-none focus:border-terracotta" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-charcoal uppercase mb-1">Data da Entrevista</label>
+            <input id="input-interview-date" type="text" placeholder="Ex.: 08/12/2026" class="w-full px-3.5 py-2 rounded-xl border border-ochre/40 text-sm focus:outline-none focus:border-terracotta" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-charcoal uppercase mb-1">Fala / Depoimento do Entrevistado</label>
+          <textarea id="input-interview-quote" rows="3" placeholder="Ex.: Aqui a gente usa coxão mole fresco, coloca pouco sal e deixa secar na sombra..." class="w-full px-3.5 py-2 rounded-xl border border-ochre/40 text-sm focus:outline-none focus:border-terracotta"></textarea>
+        </div>
+
+        <div class="pt-2 border-t border-ochre/20 space-y-2.5">
+          <span class="block text-xs font-bold text-terracotta uppercase">Legendas Explicativas das Fotos</span>
+          <input id="input-caption-1" type="text" placeholder="Legenda Foto 1 (Início): Ex.: Peça de carne de sol em açougue de Carlos Chagas" class="w-full px-3 py-1.5 rounded-lg border border-ochre/40 text-xs focus:outline-none focus:border-terracotta" />
+          <input id="input-caption-2" type="text" placeholder="Legenda Foto 2 (Como é feita): Ex.: Carne de sol sendo salgada em Carlos Chagas, MG" class="w-full px-3 py-1.5 rounded-lg border border-ochre/40 text-xs focus:outline-none focus:border-terracotta" />
+          <input id="input-caption-3" type="text" placeholder="Legenda Foto 3 (Onde encontrar): Ex.: Carne de sol pronta no comércio de Carlos Chagas" class="w-full px-3 py-1.5 rounded-lg border border-ochre/40 text-xs focus:outline-none focus:border-terracotta" />
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end gap-2 pt-2 border-t border-ochre/20">
+        <button type="button" onclick="toggleStudentModal()" class="px-4 py-2 rounded-xl text-sm font-medium text-warmGray hover:bg-parchmentDark cursor-pointer">
+          Cancelar
+        </button>
+        <button type="button" onclick="saveInterviewData()" class="px-5 py-2 rounded-xl text-sm font-semibold bg-terracotta hover:bg-terracottaDark text-white shadow-sm cursor-pointer">
+          Salvar no Site
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notificação Toast -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 bg-charcoal text-parchment px-4 py-3 rounded-xl shadow-lg border border-ochre/40 text-xs sm:text-sm font-medium flex items-center gap-2.5 transition-all duration-300 translate-y-20 opacity-0 pointer-events-none">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-ochreLight shrink-0"></i>
+    <span id="toast-message">Ação concluída com sucesso!</span>
+  </div>
+
+  <script>
+    let currentPage = 'inicio';
+
+    const svgIcons = {
+      'edit-3': '<path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>',
+      'copy': '<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>',
+      'sun': '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-15.07 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-15.66 6.36 1.41-1.41M17.66 6.34l1.41-1.41"/>',
+      'map-pin': '<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>',
+      'arrow-right': '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',
+      'store': '<path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/>',
+      'landmark': '<line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/>',
+      'flame': '<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>',
+      'utensils': '<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>',
+      'soup': '<path d="M12 21a9 9 0 0 0 9-9H3a9 9 0 0 0 9 9Z"/><path d="M7 21h10"/><path d="M19.5 12 22 6"/><path d="M16.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.73 1.62"/><path d="M11.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.73 1.62"/><path d="M6.25 3c.27.1.8.53.75 1.36-.06.83-.93 1.2-1 2.02-.05.78.34 1.24.73 1.62"/>',
+      'sparkles': '<path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/><path d="M5 3v4"/><path d="M19 17v4"/><path d="M3 5h4"/><path d="M17 19h4"/>',
+      'chef-hat': '<path d="M6 13.87A4 4 0 0 1 7.41 6a5.11 5.11 0 0 1 1.05-1.54 5 5 0 0 1 7.08 0A5.11 5.11 0 0 1 16.59 6 4 4 0 0 1 18 13.87V21H6Z"/><line x1="6" x2="18" y1="17" y2="17"/>',
+      'scissors': '<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" x2="8.12" y1="4" y2="15.88"/><line x1="14.47" x2="20" y1="14.48" y2="20"/><line x1="8.12" x2="12" y1="8.12" y2="12"/>',
+      'scale': '<path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/>',
+      'clock': '<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>',
+      'wind': '<path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2"/><path d="M9.6 4.6A2 2 0 1 1 11 8H2"/><path d="M12.6 19.4A2 2 0 1 0 14 16H2"/>',
+      'edit-2': '<path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/>',
+      'mic': '<path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/>',
+      'navigation': '<polygon points="3 11 22 2 13 21 11 13 3 11"/>',
+      'external-link': '<path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>',
+      'compass': '<circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>',
+      'search': '<circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>',
+      'book-open': '<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>',
+      'newspaper': '<path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/>',
+      'instagram': '<rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>',
+      'x': '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+      'check-circle-2': '<circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>'
+    };
+
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('[data-lucide]').forEach(el => {
+        const name = el.getAttribute('data-lucide');
+        if (svgIcons[name]) {
+          const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+          svg.setAttribute('class', el.getAttribute('class') || 'w-4 h-4');
+          svg.setAttribute('viewBox', '0 0 24 24');
+          svg.setAttribute('fill', 'none');
+          svg.setAttribute('stroke', 'currentColor');
+          svg.setAttribute('stroke-width', '2');
+          svg.setAttribute('stroke-linecap', 'round');
+          svg.setAttribute('stroke-linejoin', 'round');
+          svg.innerHTML = svgIcons[name];
+          el.replaceWith(svg);
+        }
+      });
+    });
+
+    function switchPage(pageId) {
+      currentPage = pageId;
+
+      document.querySelectorAll('.page-section').forEach(section => {
+        section.classList.add('hidden');
+      });
+
+      const targetSection = document.getElementById('page-' + pageId);
+      if (targetSection) {
+        targetSection.classList.remove('hidden');
+      }
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.classList.remove('bg-terracotta', 'text-white', 'shadow-sm');
+        btn.classList.add('text-charcoal', 'hover:bg-parchmentDark');
+      });
+
+      const activeBtn = document.getElementById('nav-' + pageId);
+      if (activeBtn) {
+        activeBtn.classList.remove('text-charcoal', 'hover:bg-parchmentDark');
+        activeBtn.classList.add('bg-terracotta', 'text-white', 'shadow-sm');
+      }
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleStudentModal() {
+      const modal = document.getElementById('student-modal');
+      if (modal) {
+        modal.classList.toggle('hidden');
+      }
+    }
+
+    function saveInterviewData() {
+      const devName = document.getElementById('input-dev-name').value.trim();
+      const devIgHandle = document.getElementById('input-dev-ig-handle').value.trim();
+      const devIgUrl = document.getElementById('input-dev-ig-url').value.trim();
+
+      const name = document.getElementById('input-interview-name').value.trim();
+      const role = document.getElementById('input-interview-role').value.trim();
+      const date = document.getElementById('input-interview-date').value.trim();
+      const quote = document.getElementById('input-interview-quote').value.trim();
+
+      const cap1 = document.getElementById('input-caption-1').value.trim();
+      const cap2 = document.getElementById('input-caption-2').value.trim();
+      const cap3 = document.getElementById('input-caption-3').value.trim();
+
+      if (devName) {
+        document.getElementById('footer-dev-name').textContent = devName;
+      }
+      if (devIgHandle) {
+        const cleanHandle = devIgHandle.startsWith('@') ? devIgHandle : '@' + devIgHandle;
+        document.getElementById('footer-dev-instagram-label').textContent = cleanHandle;
+        if (!devIgUrl) {
+          document.getElementById('footer-dev-instagram-link').href = 'https://www.instagram.com/' + cleanHandle.slice(1) + '/';
+        }
+      }
+      if (devIgUrl) {
+        const safeUrl = devIgUrl.startsWith('http://') || devIgUrl.startsWith('https://') ? devIgUrl : 'https://' + devIgUrl;
+        document.getElementById('footer-dev-instagram-link').href = safeUrl;
+        if (!devIgHandle) {
+          document.getElementById('footer-dev-instagram-label').textContent = 'Instagram';
+        }
+      }
+
+      if (name) {
+        document.getElementById('display-interview-name').textContent = name;
+        document.getElementById('fontes-interview-name').textContent = name;
+        document.getElementById('home-interview-name').textContent = name;
+      }
+      if (role || date) {
+        const formattedRole = `${role || 'Produtor local'} · Carlos Chagas, MG (Autorizado em ${date || '08/12/2026'})`;
+        document.getElementById('display-interview-role').textContent = formattedRole;
+        document.getElementById('fontes-interview-role').textContent = formattedRole;
+        document.getElementById('home-interview-role').textContent = `${role || 'Açougueiro local'} · Carlos Chagas, MG`;
+      }
+      if (quote) {
+        const cleanQuote = `“${quote.replace(/^[“"]|[”"]$/g, '')}”`;
+        document.getElementById('display-interview-quote').textContent = cleanQuote;
+        document.getElementById('home-interview-quote').textContent = cleanQuote;
+      }
+      if (cap1) document.getElementById('caption-photo-1').textContent = cap1;
+      if (cap2) document.getElementById('caption-photo-2').textContent = cap2;
+      if (cap3) document.getElementById('caption-photo-3').textContent = cap3;
+
+      toggleStudentModal();
+      showToast('Dados do rodapé, entrevista e legendas atualizados!');
+    }
+
+    function copyCurrentPageText() {
+      const section = document.getElementById('page-' + currentPage);
+      if (!section) return;
+
+      const textToCopy = section.innerText
+        .replace(/Editar Nome e Fala do Entrevistado/g, '')
+        .trim();
+
+      const textarea = document.createElement('textarea');
+      textarea.value = textToCopy;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+
+      try {
+        document.execCommand('copy');
+        showToast('Texto da página copiado!');
+      } catch (err) {
+        showToast('Não foi possível copiar automaticamente. Selecione o texto na tela.');
+      }
+
+      document.body.removeChild(textarea);
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      if (toast && toastMsg) {
+        toastMsg.textContent = message;
+        toast.classList.remove('translate-y-20', 'opacity-0');
+        setTimeout(() => {
+          toast.classList.add('translate-y-20', 'opacity-0');
+        }, 3500);
+      }
+    }
+  </script>
+</body>
+</html>

@@ -36,123 +36,179 @@ const svgIcons = {
   'check-circle-2': '<circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>'
 };
 
-document.addEventListener('DOMContentLoaded', () => {
-  document.querySelectorAll('[data-lucide]').forEach(el => {
-    const name = el.getAttribute('data-lucide');
-    if (svgIcons[name]) {
-      const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-      svg.setAttribute('class', el.getAttribute('class') || 'w-4 h-4');
-      svg.setAttribute('viewBox', '0 0 24 24');
-      svg.setAttribute('fill', 'none');
-      svg.setAttribute('stroke', 'currentColor');
-      svg.setAttribute('stroke-width', '2');
-      svg.setAttribute('stroke-linecap', 'round');
-      svg.setAttribute('stroke-linejoin', 'round');
-      svg.innerHTML = svgIcons[name];
-      el.replaceWith(svg);
-    }
-  });
-});
+function renderLucideIcons() {
+  try {
+    document.querySelectorAll('[data-lucide]').forEach((el) => {
+      const name = el.getAttribute('data-lucide');
+      if (name && svgIcons[name]) {
+        const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        const className = el.getAttribute('class') || 'w-4 h-4';
+        svg.setAttribute('class', className);
+        svg.setAttribute('viewBox', '0 0 24 24');
+        svg.setAttribute('fill', 'none');
+        svg.setAttribute('stroke', 'currentColor');
+        svg.setAttribute('stroke-width', '2');
+        svg.setAttribute('stroke-linecap', 'round');
+        svg.setAttribute('stroke-linejoin', 'round');
+        svg.setAttribute('aria-hidden', 'true');
+        svg.innerHTML = svgIcons[name];
+        if (el.parentNode) {
+          el.parentNode.replaceChild(svg, el);
+        }
+      }
+    });
+  } catch (err) {
+    console.error('Erro ao renderizar ícones:', err);
+  }
+}
 
 function switchPage(pageId) {
-  currentPage = pageId;
+  try {
+    currentPage = pageId;
 
-  document.querySelectorAll('.page-section').forEach(section => {
-    section.classList.add('hidden');
-  });
+    document.querySelectorAll('.page-section').forEach((section) => {
+      section.classList.add('hidden');
+    });
 
-  const targetSection = document.getElementById('page-' + pageId);
-  if (targetSection) {
-    targetSection.classList.remove('hidden');
+    const targetSection = document.getElementById('page-' + pageId);
+    if (targetSection) {
+      targetSection.classList.remove('hidden');
+    }
+
+    document.querySelectorAll('.nav-btn').forEach((btn) => {
+      btn.classList.remove('bg-terracotta', 'text-white', 'shadow-sm');
+      btn.classList.add('text-charcoal', 'hover:bg-parchmentDark');
+    });
+
+    const activeBtn = document.getElementById('nav-' + pageId);
+    if (activeBtn) {
+      activeBtn.classList.remove('text-charcoal', 'hover:bg-parchmentDark');
+      activeBtn.classList.add('bg-terracotta', 'text-white', 'shadow-sm');
+    }
+
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  } catch (err) {
+    console.error('Erro ao alternar página:', err);
   }
-
-  document.querySelectorAll('.nav-btn').forEach(btn => {
-    btn.classList.remove('bg-terracotta', 'text-white', 'shadow-sm');
-    btn.classList.add('text-charcoal', 'hover:bg-parchmentDark');
-  });
-
-  const activeBtn = document.getElementById('nav-' + pageId);
-  if (activeBtn) {
-    activeBtn.classList.remove('text-charcoal', 'hover:bg-parchmentDark');
-    activeBtn.classList.add('bg-terracotta', 'text-white', 'shadow-sm');
-  }
-
-  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function toggleStudentModal() {
-  const modal = document.getElementById('student-modal');
-  if (modal) {
-    modal.classList.toggle('hidden');
+  try {
+    const modal = document.getElementById('student-modal');
+    if (modal) {
+      modal.classList.toggle('hidden');
+    }
+  } catch (err) {
+    console.error('Erro ao abrir/fechar modal:', err);
   }
+}
+
+function setTextSafe(id, value) {
+  const el = document.getElementById(id);
+  if (el && value) {
+    el.textContent = value;
+  }
+}
+
+function getInputValueSafe(id) {
+  const el = document.getElementById(id);
+  return el ? el.value.trim() : '';
 }
 
 function saveInterviewData() {
-  const devName = document.getElementById('input-dev-name').value.trim();
-  const devIgHandle = document.getElementById('input-dev-ig-handle').value.trim();
-  const devIgUrl = document.getElementById('input-dev-ig-url').value.trim();
+  try {
+    const devName = getInputValueSafe('input-dev-name');
+    const devIgHandle = getInputValueSafe('input-dev-ig-handle');
+    const devIgUrl = getInputValueSafe('input-dev-ig-url');
 
-  const name = document.getElementById('input-interview-name').value.trim();
-  const role = document.getElementById('input-interview-role').value.trim();
-  const date = document.getElementById('input-interview-date').value.trim();
-  const quote = document.getElementById('input-interview-quote').value.trim();
+    const name = getInputValueSafe('input-interview-name');
+    const role = getInputValueSafe('input-interview-role');
+    const date = getInputValueSafe('input-interview-date');
+    const quote = getInputValueSafe('input-interview-quote');
 
-  const cap1 = document.getElementById('input-caption-1').value.trim();
-  const cap2 = document.getElementById('input-caption-2').value.trim();
-  const cap3 = document.getElementById('input-caption-3').value.trim();
+    const cap1 = getInputValueSafe('input-caption-1');
+    const cap2 = getInputValueSafe('input-caption-2');
+    const cap3 = getInputValueSafe('input-caption-3');
 
-  if (devName) {
-    document.getElementById('footer-dev-name').textContent = devName;
-  }
-  if (devIgHandle) {
-    const cleanHandle = devIgHandle.startsWith('@') ? devIgHandle : '@' + devIgHandle;
-    document.getElementById('footer-dev-instagram-label').textContent = cleanHandle;
-    if (!devIgUrl) {
-      document.getElementById('footer-dev-instagram-link').href = 'https://www.instagram.com/' + cleanHandle.slice(1) + '/';
+    if (devName) {
+      setTextSafe('footer-dev-name', devName);
     }
-  }
-  if (devIgUrl) {
-    const safeUrl = devIgUrl.startsWith('http://') || devIgUrl.startsWith('https://') ? devIgUrl : 'https://' + devIgUrl;
-    document.getElementById('footer-dev-instagram-link').href = safeUrl;
-    if (!devIgHandle) {
-      document.getElementById('footer-dev-instagram-label').textContent = 'Instagram';
+
+    const igLink = document.getElementById('footer-dev-instagram-link');
+    if (devIgHandle) {
+      const cleanHandle = devIgHandle.startsWith('@') ? devIgHandle : '@' + devIgHandle;
+      setTextSafe('footer-dev-instagram-label', cleanHandle);
+      if (!devIgUrl && igLink) {
+        igLink.href = 'https://www.instagram.com/' + cleanHandle.slice(1) + '/';
+      }
     }
-  }
 
-  if (name) {
-    document.getElementById('display-interview-name').textContent = name;
-    document.getElementById('fontes-interview-name').textContent = name;
-    document.getElementById('home-interview-name').textContent = name;
-  }
-  if (role || date) {
-    const formattedRole = `${role || 'Produtor local'} · Carlos Chagas, MG (Autorizado em ${date || '09/12/2026'})`;
-    document.getElementById('display-interview-role').textContent = formattedRole;
-    document.getElementById('fontes-interview-role').textContent = formattedRole;
-    document.getElementById('home-interview-role').textContent = `${role || 'Açougueiro local'} · Carlos Chagas, MG`;
-  }
-  if (quote) {
-    const cleanQuote = `“${quote.replace(/^[“"]|[”"]$/g, '')}”`;
-    document.getElementById('display-interview-quote').textContent = cleanQuote;
-    document.getElementById('home-interview-quote').textContent = cleanQuote;
-  }
-  if (cap1) document.getElementById('caption-photo-1').textContent = cap1;
-  if (cap2) document.getElementById('caption-photo-2').textContent = cap2;
-  if (cap3) document.getElementById('caption-photo-3').textContent = cap3;
+    if (devIgUrl && igLink) {
+      const safeUrl = devIgUrl.startsWith('http://') || devIgUrl.startsWith('https://')
+        ? devIgUrl
+        : 'https://' + devIgUrl;
+      igLink.href = safeUrl;
+      if (!devIgHandle) {
+        setTextSafe('footer-dev-instagram-label', 'Instagram');
+      }
+    }
 
-  toggleStudentModal();
-  showToast('Dados do rodapé, entrevista e legendas atualizados!');
+    if (name) {
+      setTextSafe('display-interview-name', name);
+      setTextSafe('fontes-interview-name', name);
+      setTextSafe('home-interview-name', name);
+    }
+
+    if (role || date) {
+      const formattedRole = `${role || 'Produtor local'} · Carlos Chagas, MG (Autorizado em ${date || '09/12/2026'})`;
+      setTextSafe('display-interview-role', formattedRole);
+      setTextSafe('fontes-interview-role', formattedRole);
+      setTextSafe('home-interview-role', `${role || 'Açougueiro local'} · Carlos Chagas, MG`);
+    }
+
+    if (quote) {
+      const cleanQuote = `“${quote.replace(/^[“"]|[”"]$/g, '')}”`;
+      setTextSafe('display-interview-quote', cleanQuote);
+      setTextSafe('home-interview-quote', cleanQuote);
+    }
+
+    if (cap1) setTextSafe('caption-photo-1', cap1);
+    if (cap2) setTextSafe('caption-photo-2', cap2);
+    if (cap3) setTextSafe('caption-photo-3', cap3);
+
+    toggleStudentModal();
+    showToast('Dados do rodapé, entrevista e legendas atualizados!');
+  } catch (err) {
+    console.error('Erro ao salvar dados:', err);
+    showToast('Não foi possível salvar os dados. Verifique os campos.');
+  }
 }
 
 function copyCurrentPageText() {
-  const section = document.getElementById('page-' + currentPage);
-  if (!section) return;
+  try {
+    const section = document.getElementById('page-' + currentPage);
+    if (!section) return;
 
-  const textToCopy = section.innerText
-    .replace(/Editar Nome e Fala do Entrevistado/g, '')
-    .trim();
+    const textToCopy = section.innerText
+      .replace(/Editar Nome e Fala do Entrevistado/g, '')
+      .trim();
 
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(textToCopy)
+        .then(() => showToast('Texto da página copiado!'))
+        .catch(() => fallbackCopyText(textToCopy));
+    } else {
+      fallbackCopyText(textToCopy);
+    }
+  } catch (err) {
+    console.error('Erro ao copiar texto:', err);
+    showToast('Não foi possível copiar automaticamente.');
+  }
+}
+
+function fallbackCopyText(text) {
   const textarea = document.createElement('textarea');
-  textarea.value = textToCopy;
+  textarea.value = text;
   textarea.style.position = 'fixed';
   textarea.style.opacity = '0';
   document.body.appendChild(textarea);
@@ -169,13 +225,30 @@ function copyCurrentPageText() {
 }
 
 function showToast(message) {
-  const toast = document.getElementById('toast');
-  const toastMsg = document.getElementById('toast-message');
-  if (toast && toastMsg) {
-    toastMsg.textContent = message;
-    toast.classList.remove('translate-y-20', 'opacity-0');
-    setTimeout(() => {
-      toast.classList.add('translate-y-20', 'opacity-0');
-    }, 3500);
+  try {
+    const toast = document.getElementById('toast');
+    const toastMsg = document.getElementById('toast-message');
+    if (toast && toastMsg) {
+      toastMsg.textContent = message;
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      setTimeout(() => {
+        toast.classList.add('translate-y-20', 'opacity-0');
+      }, 3500);
+    }
+  } catch (err) {
+    console.error('Erro no toast:', err);
   }
+}
+
+// Garante acesso global explícito para atributos onclick do HTML
+window.switchPage = switchPage;
+window.toggleStudentModal = toggleStudentModal;
+window.saveInterviewData = saveInterviewData;
+window.copyCurrentPageText = copyCurrentPageText;
+window.showToast = showToast;
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', renderLucideIcons);
+} else {
+  renderLucideIcons();
 }

@@ -189,17 +189,17 @@
         <a href="#inicio" id="nav-inicio" onclick="switchPage('inicio'); return false;" class="nav-btn px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition whitespace-nowrap cursor-pointer bg-terracotta text-white shadow-sm">
           Início
         </a>
-        <a href="#patrimonio" id="nav-patrimonio" onclick="switchPage('patrimonio'); return false;" class="nav-btn px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition whitespace-nowrap cursor-pointer text-charcoal hover:bg-parchmentDark">
-          Patrimônio Material e Imaterial
+        <a href="#patrimonio-material" id="nav-patrimonio-material" onclick="switchPage('patrimonio-material'); return false;" class="nav-btn px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition whitespace-nowrap cursor-pointer text-charcoal hover:bg-parchmentDark">
+          Patrimônio Material
+        </a>
+        <a href="#patrimonio-imaterial" id="nav-patrimonio-imaterial" onclick="switchPage('patrimonio-imaterial'); return false;" class="nav-btn px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition whitespace-nowrap cursor-pointer text-charcoal hover:bg-parchmentDark">
+          Patrimônio Imaterial
         </a>
         <a href="#como-e-feita" id="nav-como-e-feita" onclick="switchPage('como-e-feita'); return false;" class="nav-btn px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition whitespace-nowrap cursor-pointer text-charcoal hover:bg-parchmentDark">
           Como é feita
         </a>
         <a href="#onde-encontrar" id="nav-onde-encontrar" onclick="switchPage('onde-encontrar'); return false;" class="nav-btn px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition whitespace-nowrap cursor-pointer text-charcoal hover:bg-parchmentDark">
           Onde encontrar
-        </a>
-        <a href="#fontes" id="nav-fontes" onclick="switchPage('fontes'); return false;" class="nav-btn px-3 py-2 rounded-lg text-xs sm:text-sm font-semibold transition whitespace-nowrap cursor-pointer text-charcoal hover:bg-parchmentDark">
-          Fontes
         </a>
       </nav>
     </div>
@@ -231,17 +231,17 @@
             </p>
 
             <div class="pt-2 flex flex-wrap gap-3">
-              <button type="button" onclick="switchPage('patrimonio')" class="inline-flex items-center gap-2 bg-ochre hover:bg-terracotta text-white font-semibold px-4 py-3 rounded-xl transition shadow-sm cursor-pointer text-sm">
-                <span>Patrimônio Material e Imaterial</span>
-                <i data-lucide="landmark" class="w-4 h-4"></i>
+              <button type="button" onclick="switchPage('patrimonio-material')" class="inline-flex items-center gap-2 bg-terracotta hover:bg-terracottaDark text-white font-semibold px-4 py-3 rounded-xl transition shadow-sm cursor-pointer text-sm">
+                <i data-lucide="package" class="w-4 h-4"></i>
+                <span>Patrimônio Material</span>
               </button>
-              <button type="button" onclick="switchPage('como-e-feita')" class="inline-flex items-center gap-2 bg-terracotta hover:bg-terracottaDark text-white font-semibold px-5 py-3 rounded-xl transition shadow-sm cursor-pointer text-sm">
-                <span>Conhecer o Preparo</span>
-                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              <button type="button" onclick="switchPage('patrimonio-imaterial')" class="inline-flex items-center gap-2 bg-ochre hover:bg-terracotta text-white font-semibold px-4 py-3 rounded-xl transition shadow-sm cursor-pointer text-sm">
+                <i data-lucide="sparkles" class="w-4 h-4"></i>
+                <span>Patrimônio Imaterial</span>
               </button>
-              <button type="button" onclick="switchPage('onde-encontrar')" class="inline-flex items-center gap-2 bg-parchment hover:bg-parchmentDark text-charcoal border border-ochre/40 font-semibold px-4 py-3 rounded-xl transition cursor-pointer text-sm">
-                <i data-lucide="store" class="w-4 h-4 text-terracotta"></i>
-                <span>Onde Comprar</span>
+              <button type="button" onclick="switchPage('como-e-feita')" class="inline-flex items-center gap-2 bg-parchment hover:bg-parchmentDark text-charcoal border border-ochre/40 font-semibold px-4 py-3 rounded-xl transition cursor-pointer text-sm">
+                <span>Como é feita</span>
+                <i data-lucide="arrow-right" class="w-4 h-4 text-terracotta"></i>
               </button>
             </div>
           </div>
@@ -253,10 +253,10 @@
                 <span>Imagem Explicativa · Início</span>
               </div>
               <div class="relative rounded-2xl overflow-hidden bg-white border-2 border-terracotta/40 shadow-md aspect-[4/3] w-full flex items-center justify-center group">
-                <img id="preview-photo-1" src="foto1.jpg" alt="Peça artesanal de carne de sol em Carlos Chagas, MG" class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80';" />
+                <img id="preview-photo-1" src="ta-img-20180304-205411.jpg" alt="Carne de sol acebolada na chapa de ferro com batatas fritas em Carlos Chagas, MG" class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80';" />
               </div>
               <figcaption class="text-xs text-warmGray italic leading-snug bg-white/85 p-2.5 rounded-lg border border-ochre/20">
-                <strong>Explicação da imagem:</strong> <span id="caption-photo-1">Peça artesanal de carne de sol em Carlos Chagas, MG, símbolo da tradição pecuária e culinária que compõe o patrimônio cultural do município.</span>
+                <strong>Explicação da imagem:</strong> <span id="caption-photo-1">Carne de sol acebolada servida na chapa de ferro quente com acompanhamentos, prato tradicional da culinária de Carlos Chagas, MG.</span>
               </figcaption>
             </figure>
           </div>
@@ -427,126 +427,92 @@
     </section>
 
     <!-- ========================================================= -->
-    <!-- PÁGINA 2: PATRIMÔNIO MATERIAL E IMATERIAL                 -->
+    <!-- PÁGINA 2: PATRIMÔNIO MATERIAL                             -->
     <!-- ========================================================= -->
-    <section id="page-patrimonio" aria-label="Patrimônio Material e Imaterial" class="page-section hidden fade-in space-y-10">
+    <section id="page-patrimonio-material" aria-label="Patrimônio Material" class="page-section hidden fade-in space-y-10">
 
-      <!-- Cabeçalho da Página de Patrimônio Material e Imaterial -->
+      <!-- Cabeçalho da Página de Patrimônio Material -->
       <article class="bg-white rounded-2xl p-6 sm:p-8 border border-ochre/25 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <div class="lg:col-span-7 space-y-4">
-          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ochreLight text-terracotta text-xs font-bold uppercase tracking-wider">
-            <i data-lucide="landmark" class="w-3.5 h-3.5"></i>
-            Patrimônio Cultural de Carlos Chagas, MG
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-terracotta/10 text-terracotta text-xs font-bold uppercase tracking-wider">
+            <i data-lucide="package" class="w-3.5 h-3.5"></i>
+            Dimensão Física e Concreta · Carlos Chagas, MG
           </span>
           <h1 class="font-editorial text-3xl sm:text-4xl font-extrabold text-charcoal">
-            Patrimônio Material e Imaterial da Carne de Sol de Carlos Chagas, MG
+            Patrimônio Material da Carne de Sol em Carlos Chagas, MG
           </h1>
           <p class="text-warmGray leading-relaxed">
-            No estudo do patrimônio cultural, a <strong>carne de sol de Carlos Chagas, MG</strong> destaca-se porque une duas dimensões inseparáveis: o <strong>patrimônio material</strong> (os objetos, alimentos, ferramentas, espaços de produção e pontos históricos da cidade) e o <strong>patrimônio imaterial</strong> (os saberes artesanais, o modo de fazer, as receitas familiares e as celebrações comunitárias do Vale do Mucuri).
+            Segundo o conceito adotado pelo <strong>IPHAN</strong>, o <strong>patrimônio material</strong> reúne os bens culturais tangíveis, concretos e físicos que contam a história de um povo. Em <strong>Carlos Chagas, MG</strong>, a cadeia da carne de sol se apoia em estruturas materiais históricas, comerciais e produtivas ligadas ao rebanho bovino da chamada <em>"Capital do Boi"</em>.
           </p>
           <p class="text-warmGray leading-relaxed">
-            Desde a época do antigo povoado de Urucu e da histórica <strong>Estrada de Ferro Bahia-Minas</strong> até a consolidação da pecuária na <em>"Capital do Boi"</em>, essa tradição atravessou gerações e permanece viva na mesa e na economia dos chaguenses.
+            Desde os antigos entrepostos comerciais da <strong>Estrada de Ferro Bahia-Minas</strong> até os açougues tradicionais, feiras livres e restaurantes atuais, esses espaços e objetos materiais dão suporte físico à identidade econômica e cultural do município.
           </p>
         </div>
 
         <!-- Imagem Explicativa da Página 2 -->
         <figure class="lg:col-span-5 bg-parchment p-4 rounded-2xl border border-ochre/30 shadow-xs space-y-3">
           <div class="text-[11px] font-bold uppercase tracking-wider text-terracotta">
-            <span>Imagem Explicativa · Patrimônio Material e Imaterial</span>
+            <span>Imagem Explicativa · Patrimônio Material</span>
           </div>
           <div class="relative rounded-xl overflow-hidden bg-parchmentDark border border-ochre/30 aspect-[4/3] w-full flex items-center justify-center group">
-            <img id="preview-photo-historia" src="foto1.jpg" alt="Carne de sol tradicional representando o patrimônio material e imaterial de Carlos Chagas, MG" class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=80';" />
+            <img id="preview-photo-material" src="images.jpg" alt="Cortes bovinos selecionados no comércio local representando o patrimônio material de Carlos Chagas, MG" class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=80';" />
           </div>
           <figcaption class="text-xs text-warmGray italic leading-snug">
-            <strong>Explicação da imagem:</strong> A peça de carne de sol une o bem físico (patrimônio material) ao saber artesanal transmitido entre gerações em Carlos Chagas, MG (patrimônio imaterial).
+            <strong>Explicação da imagem:</strong> Cortes bovinos selecionados, embalagens e insumos comercializados em Carlos Chagas, MG — exemplos concretos dos bens materiais que sustentam a produção local.
           </figcaption>
         </figure>
       </article>
 
-      <!-- Quadro Comparativo: Patrimônio Material vs. Patrimônio Imaterial -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
-
-        <!-- Card 1: Patrimônio Material -->
-        <article class="bg-white rounded-2xl p-6 sm:p-8 border-2 border-terracotta/25 shadow-sm space-y-4">
-          <div class="flex items-center gap-3">
-            <div class="w-11 h-11 rounded-xl bg-terracotta text-ochreLight flex items-center justify-center shrink-0">
-              <i data-lucide="package" class="w-5 h-5"></i>
-            </div>
-            <div>
-              <span class="text-xs font-bold uppercase tracking-wider text-terracotta">Dimensão Física e Concreta</span>
-              <h2 class="font-editorial text-2xl font-bold text-charcoal">
-                Patrimônio Material
-              </h2>
-            </div>
+      <!-- Elementos do Patrimônio Material -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="bg-white rounded-2xl p-6 border-2 border-terracotta/25 shadow-sm space-y-3">
+          <div class="w-11 h-11 rounded-xl bg-terracotta text-ochreLight flex items-center justify-center">
+            <i data-lucide="package" class="w-5 h-5"></i>
           </div>
-
+          <h2 class="font-editorial text-xl font-bold text-charcoal">
+            Matéria-Prima e Cortes Bovinos
+          </h2>
           <p class="text-sm text-warmGray leading-relaxed">
-            O <strong>patrimônio material</strong> compreende os elementos palpáveis, físicos e territoriais ligados à produção, circulação e consumo da carne de sol em <strong>Carlos Chagas, MG</strong>:
+            Peças nobres oriundas da pecuária do Vale do Mucuri — como coxão mole, chã de fora, contrafilé e patinho — além do sal refinado e da manteiga de garrafa que compõem o produto físico comercializado na cidade.
           </p>
-
-          <ul class="space-y-3 text-sm text-charcoal">
-            <li class="p-3 rounded-xl bg-parchment border border-ochre/20">
-              <strong class="text-terracotta block">A Matéria-Prima e o Produto Físico:</strong>
-              <span class="text-warmGray">Os cortes nobres do rebanho bovino do Vale do Mucuri (coxão mole, chã de fora, contrafilé), o sal refinado, a manteiga de garrafa e a própria peça curada.</span>
-            </li>
-            <li class="p-3 rounded-xl bg-parchment border border-ochre/20">
-              <strong class="text-terracotta block">Utensílios e Estruturas de Produção:</strong>
-              <span class="text-warmGray">Facas de manteação, mesas de corte, ganchos de secagem, salas ventiladas, chapas de ferro e fogões a lenha onde a carne ganha cor e sabor.</span>
-            </li>
-            <li class="p-3 rounded-xl bg-parchment border border-ochre/20">
-              <strong class="text-terracotta block">Espaços Históricos e Comerciais:</strong>
-              <span class="text-warmGray">Os açougues tradicionais, a feira livre municipal, os restaurantes locais e o antigo corredor da Estrada de Ferro Bahia-Minas que marcou o desenvolvimento urbano da cidade.</span>
-            </li>
-          </ul>
         </article>
 
-        <!-- Card 2: Patrimônio Imaterial -->
-        <article class="bg-white rounded-2xl p-6 sm:p-8 border-2 border-ochre/35 shadow-sm space-y-4">
-          <div class="flex items-center gap-3">
-            <div class="w-11 h-11 rounded-xl bg-ochre text-white flex items-center justify-center shrink-0">
-              <i data-lucide="sparkles" class="w-5 h-5"></i>
-            </div>
-            <div>
-              <span class="text-xs font-bold uppercase tracking-wider text-ochre">Saberes, Técnicas e Memória</span>
-              <h2 class="font-editorial text-2xl font-bold text-charcoal">
-                Patrimônio Imaterial
-              </h2>
-            </div>
+        <article class="bg-white rounded-2xl p-6 border-2 border-terracotta/25 shadow-sm space-y-3">
+          <div class="w-11 h-11 rounded-xl bg-terracotta text-ochreLight flex items-center justify-center">
+            <i data-lucide="utensils" class="w-5 h-5"></i>
           </div>
-
+          <h2 class="font-editorial text-xl font-bold text-charcoal">
+            Utensílios e Estruturas de Cura
+          </h2>
           <p class="text-sm text-warmGray leading-relaxed">
-            O <strong>patrimônio imaterial</strong> (reconhecido nas políticas culturais como os saberes, modos de fazer e celebrações) está na inteligência prática e na identidade coletiva do povo de <strong>Carlos Chagas, MG</strong>:
+            Facas de manteação, tábuas e mesas de corte, ganchos suspensos em salas ventiladas, chapas de ferro fundido, panelas de barro e fogões a lenha utilizados nos açougues, cozinhas e restaurantes chaguenses.
           </p>
-
-          <ul class="space-y-3 text-sm text-charcoal">
-            <li class="p-3 rounded-xl bg-ochreLight/40 border border-ochre/25">
-              <strong class="text-terracotta block">O Saber-Fazer Artesanal dos Açougueiros:</strong>
-              <span class="text-warmGray">A habilidade de abrir a manta na espessura exata (3 a 5 cm) no sentido das fibras, dosar o sal leve (5% a 6%) e controlar o tempo de descanso e cura à sombra ventilada.</span>
-            </li>
-            <li class="p-3 rounded-xl bg-ochreLight/40 border border-ochre/25">
-              <strong class="text-terracotta block">Tradição Oral e Receitas Familiares:</strong>
-              <span class="text-warmGray">O conhecimento passado de pais para filhos e de mestres açougueiros para aprendizes, preservando o ponto ideal da carne com mandioca, feijão-tropeiro, paçoca e arroz com pequi.</span>
-            </li>
-            <li class="p-3 rounded-xl bg-ochreLight/40 border border-ochre/25">
-              <strong class="text-terracotta block">Celebrações, Encontros e Hospitalidade:</strong>
-              <span class="text-warmGray">O convívio em torno da mesa, as rodas de conversa nos bares e restaurantes locais e eventos culturais-esportivos como o <em>Pedal da Carne de Sol</em>, que reforçam o sentimento de pertencimento.</span>
-            </li>
-          </ul>
         </article>
 
+        <article class="bg-white rounded-2xl p-6 border-2 border-terracotta/25 shadow-sm space-y-3">
+          <div class="w-11 h-11 rounded-xl bg-terracotta text-ochreLight flex items-center justify-center">
+            <i data-lucide="store" class="w-5 h-5"></i>
+          </div>
+          <h2 class="font-editorial text-xl font-bold text-charcoal">
+            Espaços Físicos e Memória Urbana
+          </h2>
+          <p class="text-sm text-warmGray leading-relaxed">
+            Os açougues centenários e familiares, a feira livre municipal, os restaurantes da BR-418 e o traçado histórico da antiga Estrada de Ferro Bahia-Minas que impulsionou o comércio da carne na região.
+          </p>
+        </article>
       </div>
 
       <!-- Espaços Tradicionais de Convivência e Gastronomia em Carlos Chagas -->
       <article class="card-surface rounded-2xl p-6 sm:p-8 border border-ochre/25 shadow-sm space-y-5">
         <div class="border-b border-ochre/20 pb-4">
           <span class="text-xs font-bold uppercase tracking-wider text-terracotta">
-            Pontos de Encontro & Patrimônio Cultural / Público na Cidade
+            Espaços Físicos de Convivência & Gastronomia na Cidade
           </span>
           <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-charcoal mt-1">
             Restaurantes e bares tradicionais de Carlos Chagas, MG
           </h2>
           <p class="text-sm text-warmGray mt-1.5 leading-relaxed">
-            Na vida cotidiana de <strong>Carlos Chagas, MG</strong>, bares e restaurantes locais ajudam a manter viva a sociabilidade e a cultura alimentar da cidade. Vale destacar a diferença entre um <strong>bem de patrimônio público municipal</strong> (propriedade ou tombamento oficial do poder público) e um <strong>estabelecimento privado tradicional</strong> que funciona como ponto de referência cultural e gastronômico para moradores e visitantes:
+            Na paisagem urbana de <strong>Carlos Chagas, MG</strong>, bares e restaurantes locais funcionam como espaços físicos de encontro e alimentação. Vale distinguir um <strong>bem de patrimônio público municipal</strong> (propriedade ou tombamento oficial do poder público) de um <strong>estabelecimento privado tradicional</strong> que integra o patrimônio cultural e afetivo da comunidade:
           </p>
         </div>
 
@@ -569,7 +535,7 @@
               <span>R. Joaquim Murtinho, 154 · Refeição no local · Carlos Chagas, MG</span>
             </p>
             <p class="text-sm text-warmGray leading-relaxed">
-              Conhecido na cidade como <strong>Ki Bacana</strong>, o <strong>Bar Do Tião Brandão</strong> é um espaço popular de convivência e tira-gostos em <strong>Carlos Chagas, MG</strong>. Embora seja um estabelecimento comercial e não um órgão ou bem público oficial do município, sua trajetória na memória dos moradores ajuda a compor o patrimônio cultural e afetivo da vida urbana local.
+              Conhecido na cidade como <strong>Ki Bacana</strong>, o <strong>Bar Do Tião Brandão</strong> é um espaço tradicional de convivência e tira-gostos em <strong>Carlos Chagas, MG</strong>. Embora seja um estabelecimento comercial e não um bem público estatal, sua presença física e histórica na cidade compõe a memória social local.
             </p>
           </div>
 
@@ -591,98 +557,173 @@
               <span>Av. Cap. João Pinto, 10 · Refeição no local e Para viagem · Carlos Chagas, MG</span>
             </p>
             <p class="text-sm text-warmGray leading-relaxed">
-              Localizada na <strong>Av. Cap. João Pinto, 10</strong>, a <strong>Dainner Pizzaria e Restaurante</strong> integra o roteiro gastronômico de <strong>Carlos Chagas, MG</strong> com opções para refeição no local e para viagem, reunindo famílias e visitantes. Assim como outros restaurantes tradicionais do município, representa a vitalidade da cultura alimentar local, ainda que não constitua patrimônio público estatal.
+              Localizada na <strong>Av. Cap. João Pinto, 10</strong>, a <strong>Dainner Pizzaria e Restaurante</strong> integra o roteiro gastronômico de <strong>Carlos Chagas, MG</strong> com refeição no local e para viagem, reunindo moradores e visitantes em um espaço tradicional da cidade.
             </p>
           </div>
         </div>
       </article>
 
-      <!-- Dados IBGE + Pratos Típicos -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-        <aside class="lg:col-span-4 bg-terracotta text-parchment rounded-2xl p-6 sm:p-8 shadow-sm flex flex-col justify-between space-y-6">
+      <!-- Dados IBGE da Base Pecuária Material -->
+      <aside class="bg-terracotta text-parchment rounded-2xl p-6 sm:p-8 shadow-sm grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+        <div class="md:col-span-5 space-y-2">
+          <span class="inline-block px-2.5 py-1 rounded bg-white/15 text-ochreLight text-xs font-bold uppercase tracking-wider">
+            Base Pecuária · IBGE
+          </span>
+          <h2 class="font-editorial text-2xl font-bold leading-snug">
+            A Força Material da "Capital do Boi"
+          </h2>
+          <p class="text-parchment/85 text-sm">
+            Indicadores oficiais do IBGE que demonstram a dimensão territorial e produtiva de Carlos Chagas, MG:
+          </p>
+        </div>
+        <div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-4 border-t md:border-t-0 md:border-l border-white/20 pt-4 md:pt-0 md:pl-6">
           <div>
-            <span class="inline-block px-2.5 py-1 rounded bg-white/15 text-ochreLight text-xs font-bold uppercase tracking-wider mb-3">
-              Dados Oficiais · IBGE
-            </span>
-            <h2 class="font-editorial text-2xl font-bold leading-snug">
-              A Força da "Capital do Boi"
-            </h2>
-            <p class="text-parchment/80 text-sm mt-2">
-              Indicadores que explicam a base pecuária que sustenta esse patrimônio em Carlos Chagas, MG:
-            </p>
+            <div class="text-2xl sm:text-3xl font-extrabold text-ochreLight">221.260</div>
+            <div class="text-xs uppercase tracking-wider text-parchment/85 mt-1">Cabeças de gado bovino</div>
           </div>
-
-          <div class="space-y-4 border-t border-white/15 pt-4">
-            <div>
-              <div class="text-3xl font-extrabold text-ochreLight">221.260</div>
-              <div class="text-xs uppercase tracking-wider text-parchment/85">Cabeças de gado bovino (Rebanho local)</div>
-            </div>
-            <div>
-              <div class="text-2xl font-bold text-white">3.202,984 km²</div>
-              <div class="text-xs uppercase tracking-wider text-parchment/85">Área territorial no Vale do Mucuri</div>
-            </div>
-            <div>
-              <div class="text-2xl font-bold text-white">18.717 hab.</div>
-              <div class="text-xs uppercase tracking-wider text-parchment/85">População estimada do município</div>
-            </div>
-          </div>
-        </aside>
-
-        <article class="lg:col-span-8 card-surface rounded-2xl p-6 sm:p-8 border border-ochre/25 shadow-sm space-y-5">
           <div>
-            <span class="text-xs font-bold uppercase tracking-wider text-terracotta">Culinária do Vale do Mucuri</span>
-            <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-charcoal mt-1">
-              Pratos típicos com carne de sol em Carlos Chagas
-            </h2>
+            <div class="text-xl sm:text-2xl font-bold text-white">3.202,984 km²</div>
+            <div class="text-xs uppercase tracking-wider text-parchment/85 mt-1">Área territorial no Mucuri</div>
           </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div class="bg-gradient-to-b from-white to-amber-50/60 p-5 rounded-2xl border border-ochre/30 shadow-xs space-y-2">
-              <div class="w-9 h-9 rounded-lg bg-terracotta text-ochreLight flex items-center justify-center font-bold">
-                <i data-lucide="flame" class="w-4 h-4"></i>
-              </div>
-              <h3 class="font-bold text-charcoal">Carne de Sol com Mandioca</h3>
-              <p class="text-sm text-warmGray leading-relaxed">
-                Acebolada na manteiga de garrafa, servida com mandioca (aipim) cozida bem macia ou frita. O clássico número um dos restaurantes de Carlos Chagas.
-              </p>
-            </div>
-
-            <div class="bg-gradient-to-b from-white to-amber-50/60 p-5 rounded-2xl border border-ochre/30 shadow-xs space-y-2">
-              <div class="w-9 h-9 rounded-lg bg-terracotta text-ochreLight flex items-center justify-center font-bold">
-                <i data-lucide="utensils" class="w-4 h-4"></i>
-              </div>
-              <h3 class="font-bold text-charcoal">Arroz com Carne de Sol e Pequi</h3>
-              <p class="text-sm text-warmGray leading-relaxed">
-                Receita tradicional que une cubos dourados de carne de sol ao aroma marcante do pequi do cerrado e tempero verde fresco.
-              </p>
-            </div>
-
-            <div class="bg-gradient-to-b from-white to-amber-50/60 p-5 rounded-2xl border border-ochre/30 shadow-xs space-y-2">
-              <div class="w-9 h-9 rounded-lg bg-terracotta text-ochreLight flex items-center justify-center font-bold">
-                <i data-lucide="soup" class="w-4 h-4"></i>
-              </div>
-              <h3 class="font-bold text-charcoal">Feijão-Tropeiro Regional</h3>
-              <p class="text-sm text-warmGray leading-relaxed">
-                Feijão-de-corda ou carioquinha misturado com farinha de mandioca torrada, torresmo, ovos e pedaços suculentos de carne de sol.
-              </p>
-            </div>
-
-            <div class="bg-gradient-to-b from-white to-amber-50/60 p-5 rounded-2xl border border-ochre/30 shadow-xs space-y-2">
-              <div class="w-9 h-9 rounded-lg bg-terracotta text-ochreLight flex items-center justify-center font-bold">
-                <i data-lucide="sparkles" class="w-4 h-4"></i>
-              </div>
-              <h3 class="font-bold text-charcoal">Paçoca & Escondidinho</h3>
-              <p class="text-sm text-warmGray leading-relaxed">
-                Carne de sol desfiada pilada com farinha de mandioca e cebola (paçoca) ou gratinada sob purê cremoso de mandioca com requeijão.
-              </p>
-            </div>
+          <div>
+            <div class="text-xl sm:text-2xl font-bold text-white">18.717 hab.</div>
+            <div class="text-xs uppercase tracking-wider text-parchment/85 mt-1">População estimada</div>
           </div>
-        </article>
-      </div>
+        </div>
+      </aside>
     </section>
 
     <!-- ========================================================= -->
-    <!-- PÁGINA 3: COMO É FEITA                                    -->
+    <!-- PÁGINA 3: PATRIMÔNIO IMATERIAL                            -->
+    <!-- ========================================================= -->
+    <section id="page-patrimonio-imaterial" aria-label="Patrimônio Imaterial" class="page-section hidden fade-in space-y-10">
+
+      <!-- Cabeçalho da Página de Patrimônio Imaterial -->
+      <article class="bg-white rounded-2xl p-6 sm:p-8 border border-ochre/25 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-4">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ochreLight text-terracotta text-xs font-bold uppercase tracking-wider">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+            Saberes, Técnicas e Memória · Carlos Chagas, MG
+          </span>
+          <h1 class="font-editorial text-3xl sm:text-4xl font-extrabold text-charcoal">
+            Patrimônio Imaterial da Carne de Sol em Carlos Chagas, MG
+          </h1>
+          <p class="text-warmGray leading-relaxed">
+            O <strong>patrimônio imaterial</strong> abrange as práticas, representações, expressões, conhecimentos e técnicas que as comunidades reconhecem como parte integrante de sua identidade cultural — transmitidos de geração em geração e constantemente recriados em função de seu ambiente e história.
+          </p>
+          <p class="text-warmGray leading-relaxed">
+            Em <strong>Carlos Chagas, MG</strong>, o patrimônio imaterial da carne de sol vive no <strong>saber-fazer artesanal</strong> dos açougueiros e cozinheiras, nas receitas de família do Vale do Mucuri, na hospitalidade à mesa e nas celebrações comunitárias que mantêm viva a memória chaguense.
+          </p>
+        </div>
+
+        <!-- Imagem Explicativa da Página 3 -->
+        <figure class="lg:col-span-5 bg-parchment p-4 rounded-2xl border border-ochre/30 shadow-xs space-y-3">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-terracotta">
+            <span>Imagem Explicativa · Patrimônio Imaterial</span>
+          </div>
+          <div class="relative rounded-xl overflow-hidden bg-parchmentDark border border-ochre/30 aspect-[4/3] w-full flex items-center justify-center group">
+            <img id="preview-photo-imaterial" src="ta-img-20180304-205411.jpg" alt="Preparo tradicional de carne de sol acebolada representando o saber-fazer imaterial de Carlos Chagas, MG" class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=80';" />
+          </div>
+          <figcaption class="text-xs text-warmGray italic leading-snug">
+            <strong>Explicação da imagem:</strong> O modo de preparar e servir a carne de sol acebolada na chapa expressa o patrimônio imaterial transmitido entre gerações em Carlos Chagas, MG.
+          </figcaption>
+        </figure>
+      </article>
+
+      <!-- Pilares do Patrimônio Imaterial -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="bg-white rounded-2xl p-6 border-2 border-ochre/35 shadow-sm space-y-3">
+          <div class="w-11 h-11 rounded-xl bg-ochre text-white flex items-center justify-center">
+            <i data-lucide="chef-hat" class="w-5 h-5"></i>
+          </div>
+          <h2 class="font-editorial text-xl font-bold text-charcoal">
+            O Saber-Fazer dos Mestres Açougueiros
+          </h2>
+          <p class="text-sm text-warmGray leading-relaxed">
+            Conhecimento prático passado oralmente: reconhecer a maciez da peça no toque, abrir a manta de 3 a 5 cm no sentido correto das fibras, dosar o sal leve (5% a 6%) e controlar a ventilação à sombra sem ressecar a carne.
+          </p>
+        </article>
+
+        <article class="bg-white rounded-2xl p-6 border-2 border-ochre/35 shadow-sm space-y-3">
+          <div class="w-11 h-11 rounded-xl bg-ochre text-white flex items-center justify-center">
+            <i data-lucide="book-open" class="w-5 h-5"></i>
+          </div>
+          <h2 class="font-editorial text-xl font-bold text-charcoal">
+            Receitas Familiares e Tradição Oral
+          </h2>
+          <p class="text-sm text-warmGray leading-relaxed">
+            O jeito mineiro-mucuriense de cozinhar transmitido nas cozinhas de família: o ponto da carne acebolada na manteiga de garrafa, a paçoca pilada e os acompanhamentos que marcam domingos e festas em Carlos Chagas.
+          </p>
+        </article>
+
+        <article class="bg-white rounded-2xl p-6 border-2 border-ochre/35 shadow-sm space-y-3">
+          <div class="w-11 h-11 rounded-xl bg-ochre text-white flex items-center justify-center">
+            <i data-lucide="landmark" class="w-5 h-5"></i>
+          </div>
+          <h2 class="font-editorial text-xl font-bold text-charcoal">
+            Celebrações e Pertencimento Cultural
+          </h2>
+          <p class="text-sm text-warmGray leading-relaxed">
+            A gastronomia como elo de identidade coletiva: encontros comunitários, rodas de conversa e eventos regionais como o <em>Pedal da Carne de Sol</em> na Rota Bahia-Minas que celebram o orgulho de ser de Carlos Chagas.
+          </p>
+        </article>
+      </div>
+
+      <!-- Pratos Típicos que Expressam a Tradição Imaterial -->
+      <article class="card-surface rounded-2xl p-6 sm:p-8 border border-ochre/25 shadow-sm space-y-5">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-terracotta">Expressões Culinárias do Vale do Mucuri</span>
+          <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-charcoal mt-1">
+            Receitas tradicionais que preservam a memória de Carlos Chagas
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="bg-gradient-to-b from-white to-amber-50/60 p-5 rounded-2xl border border-ochre/30 shadow-xs space-y-2">
+            <div class="w-9 h-9 rounded-lg bg-terracotta text-ochreLight flex items-center justify-center font-bold">
+              <i data-lucide="flame" class="w-4 h-4"></i>
+            </div>
+            <h3 class="font-bold text-charcoal">Carne de Sol com Mandioca</h3>
+            <p class="text-sm text-warmGray leading-relaxed">
+              Acebolada na manteiga de garrafa, servida com mandioca (aipim) cozida bem macia ou frita. O clássico número um dos restaurantes de Carlos Chagas.
+            </p>
+          </div>
+
+          <div class="bg-gradient-to-b from-white to-amber-50/60 p-5 rounded-2xl border border-ochre/30 shadow-xs space-y-2">
+            <div class="w-9 h-9 rounded-lg bg-terracotta text-ochreLight flex items-center justify-center font-bold">
+              <i data-lucide="utensils" class="w-4 h-4"></i>
+            </div>
+            <h3 class="font-bold text-charcoal">Arroz com Carne de Sol e Pequi</h3>
+            <p class="text-sm text-warmGray leading-relaxed">
+              Receita tradicional que une cubos dourados de carne de sol ao aroma marcante do pequi do cerrado e tempero verde fresco.
+            </p>
+          </div>
+
+          <div class="bg-gradient-to-b from-white to-amber-50/60 p-5 rounded-2xl border border-ochre/30 shadow-xs space-y-2">
+            <div class="w-9 h-9 rounded-lg bg-terracotta text-ochreLight flex items-center justify-center font-bold">
+              <i data-lucide="soup" class="w-4 h-4"></i>
+            </div>
+            <h3 class="font-bold text-charcoal">Feijão-Tropeiro Regional</h3>
+            <p class="text-sm text-warmGray leading-relaxed">
+              Feijão-de-corda ou carioquinha misturado com farinha de mandioca torrada, torresmo, ovos e pedaços suculentos de carne de sol.
+            </p>
+          </div>
+
+          <div class="bg-gradient-to-b from-white to-amber-50/60 p-5 rounded-2xl border border-ochre/30 shadow-xs space-y-2">
+            <div class="w-9 h-9 rounded-lg bg-terracotta text-ochreLight flex items-center justify-center font-bold">
+              <i data-lucide="sparkles" class="w-4 h-4"></i>
+            </div>
+            <h3 class="font-bold text-charcoal">Paçoca & Escondidinho</h3>
+            <p class="text-sm text-warmGray leading-relaxed">
+              Carne de sol desfiada pilada com farinha de mandioca e cebola (paçoca) ou gratinada sob purê cremoso de mandioca com requeijão.
+            </p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- PÁGINA 4: COMO É FEITA                                    -->
     <!-- ========================================================= -->
     <section id="page-como-e-feita" aria-label="Como é feita" class="page-section hidden fade-in space-y-10">
 
@@ -761,10 +802,10 @@
               <span>Imagem Explicativa · Como é feita</span>
             </div>
             <div class="relative rounded-xl overflow-hidden bg-parchmentDark border border-ochre/30 shadow-sm aspect-[4/3] w-full flex items-center justify-center group">
-              <img id="preview-photo-2" src="foto2.jpg" alt="Carne de sol sendo salgada em açougue de Carlos Chagas, MG" class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1603048297172-c92544798d5a?auto=format&fit=crop&w=900&q=80';" />
+              <img id="preview-photo-2" src="images.jpg" alt="Seleção de cortes bovinos para preparo artesanal da carne de sol em Carlos Chagas, MG" class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1603048297172-c92544798d5a?auto=format&fit=crop&w=900&q=80';" />
             </div>
             <figcaption class="text-xs text-warmGray italic leading-snug">
-              <strong>Explicação da imagem:</strong> <span id="caption-photo-2">Carne de sol sendo salgada e preparada artesanalmente em açougue de Carlos Chagas, MG — detalhe do corte em manta e salga leve (5% a 6%) para manter a maciez.</span>
+              <strong>Explicação da imagem:</strong> <span id="caption-photo-2">Seleção de cortes bovinos frescos e temperos nos açougues de Carlos Chagas, MG, ponto de partida para o corte em manta e a salga leve artesanal.</span>
             </figcaption>
           </figure>
 
@@ -846,7 +887,7 @@
     </section>
 
     <!-- ========================================================= -->
-    <!-- PÁGINA 4: ONDE ENCONTRAR                                  -->
+    <!-- PÁGINA 5: ONDE ENCONTRAR                                  -->
     <!-- ========================================================= -->
     <section id="page-onde-encontrar" aria-label="Onde encontrar" class="page-section hidden fade-in space-y-8">
 
@@ -1007,10 +1048,10 @@
             <span>Imagem Explicativa · Onde encontrar</span>
           </div>
           <div class="relative rounded-xl overflow-hidden bg-parchmentDark border border-ochre/30 shadow-sm aspect-[4/3] w-full flex items-center justify-center group">
-            <img id="preview-photo-3" src="foto3.jpg" alt="Carne de sol pronta para venda e consumo em Carlos Chagas, MG" class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=80';" />
+            <img id="preview-photo-3" src="ta-img-20180304-205411.jpg" alt="Porção de carne de sol acebolada servida na chapa nos bares e restaurantes de Carlos Chagas, MG" class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=900&q=80';" />
           </div>
           <figcaption class="text-xs text-warmGray italic leading-snug">
-            <strong>Explicação da imagem:</strong> <span id="caption-photo-3">Peça de carne de sol fresca exposta no comércio tradicional de Carlos Chagas, MG, pronta para compra ou preparo na chapa com mandioca.</span>
+            <strong>Explicação da imagem:</strong> <span id="caption-photo-3">Porção de carne de sol acebolada na chapa com fritas, exemplo dos pratos servidos nos bares e restaurantes tradicionais de Carlos Chagas, MG.</span>
           </figcaption>
         </figure>
 
@@ -1066,108 +1107,33 @@
           </div>
         </aside>
       </div>
-    </section>
 
-    <!-- ========================================================= -->
-    <!-- PÁGINA 5: FONTES                                          -->
-    <!-- ========================================================= -->
-    <section id="page-fontes" aria-label="Fontes" class="page-section hidden fade-in space-y-8">
-
-      <article class="bg-white rounded-2xl p-6 sm:p-8 border border-ochre/25 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-        <div class="lg:col-span-7 space-y-3">
-          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-ochreLight text-terracotta text-xs font-bold uppercase tracking-wider">
-            <i data-lucide="book-open" class="w-3.5 h-3.5"></i>
-            Pesquisa Documental & Créditos
-          </span>
-          <h1 class="font-editorial text-3xl sm:text-4xl font-extrabold text-charcoal">
-            Fontes de pesquisa sobre a carne de sol de Carlos Chagas, MG
-          </h1>
-          <p class="text-warmGray text-base leading-relaxed">
-            Todas as informações sobre patrimônio material e imaterial, impacto econômico e turístico, referências externas, pontos locais e preparo da <strong>carne de sol em Carlos Chagas, MG</strong> reunidas neste site vêm de pesquisas em veículos de comunicação, plataformas regionais, dados oficiais e entrevistas locais.
-          </p>
-        </div>
-
-        <!-- Foto #4 na Página de Fontes -->
-        <figure class="lg:col-span-5 bg-parchment p-3.5 rounded-2xl border border-ochre/30 shadow-xs space-y-2.5">
-          <div class="text-[11px] font-bold uppercase tracking-wider text-terracotta">
-            <span>Imagem Explicativa · Fontes</span>
-          </div>
-          <div class="relative rounded-xl overflow-hidden bg-parchmentDark border border-ochre/30 aspect-[4/3] w-full flex items-center justify-center group">
-            <img id="preview-photo-4" src="foto4.jpg" alt="Registro fotográfico da carne de sol artesanal em Carlos Chagas, MG" class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-105" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=900&q=80';" />
-          </div>
-          <figcaption class="text-xs text-warmGray italic leading-snug">
-            <strong>Explicação da imagem:</strong> <span id="caption-photo-4">Amostra da carne de sol tradicional produzida em Carlos Chagas, MG, estudada nesta pesquisa escolar com apoio de açougueiros locais.</span>
-          </figcaption>
-        </figure>
-      </article>
-
-      <!-- Lista de Referências -->
-      <article class="bg-white rounded-2xl p-6 sm:p-8 border border-ochre/25 shadow-sm space-y-5">
+      <!-- Fontes e Referências da Pesquisa -->
+      <article class="bg-white rounded-2xl p-6 sm:p-8 border border-ochre/25 shadow-sm space-y-4">
         <h2 class="font-editorial text-2xl font-bold text-charcoal border-b border-ochre/20 pb-3">
-          Referências Bibliográficas, Pesquisas e Sites Consultados
+          Fontes e Referências da Pesquisa
         </h2>
-
-        <ul class="space-y-4 text-sm text-charcoal leading-relaxed">
-          <li class="p-3.5 rounded-xl bg-parchment border border-ochre/15">
-            <strong>IPHAN – INSTITUTO DO PATRIMÔNIO HISTÓRICO E ARTÍSTICO NACIONAL.</strong> Patrimônio Cultural Material e Imaterial: conceitos e salvaguarda de saberes tradicionais. Disponível em: <a href="http://portal.iphan.gov.br/pagina/detalhes/234" target="_blank" rel="noopener noreferrer" class="text-terracotta underline break-all">http://portal.iphan.gov.br/pagina/detalhes/234</a>. Acesso em: 09 dez. 2026.
+        <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm text-charcoal leading-relaxed">
+          <li class="p-3 rounded-xl bg-parchment border border-ochre/15">
+            <strong>IPHAN:</strong> Patrimônio Cultural Material e Imaterial (<a href="http://portal.iphan.gov.br/pagina/detalhes/234" target="_blank" rel="noopener noreferrer" class="text-terracotta underline">portal.iphan.gov.br</a>).
           </li>
-          <li class="p-3.5 rounded-xl bg-parchment border border-ochre/15">
-            <strong>SEBRAE MINAS (ASN MG).</strong> Pedal da Carne de Sol movimenta a Rota Bahia-Minas em Carlos Chagas / Pedal da Carne de Sol tem data marcada. Disponível em: <a href="https://mg.agenciasebrae.com.br/cultura-empreendedora/pedal-da-carne-de-sol-movimenta-a-rota-bahia-minas-neste-domingo-17-5-inscricoes-ainda-estao-abertas/" target="_blank" rel="noopener noreferrer" class="text-terracotta underline break-all">https://mg.agenciasebrae.com.br/cultura-empreendedora/pedal-da-carne-de-sol-movimenta-a-rota-bahia-minas-neste-domingo-17-5-inscricoes-ainda-estao-abertas/</a>. Acesso em: 08 dez. 2026.
+          <li class="p-3 rounded-xl bg-parchment border border-ochre/15">
+            <strong>Sebrae Minas (ASN MG):</strong> Pedal da Carne de Sol movimenta a Rota Bahia-Minas em Carlos Chagas (<a href="https://mg.agenciasebrae.com.br/cultura-empreendedora/pedal-da-carne-de-sol-movimenta-a-rota-bahia-minas-neste-domingo-17-5-inscricoes-ainda-estao-abertas/" target="_blank" rel="noopener noreferrer" class="text-terracotta underline">agenciasebrae.com.br</a>).
           </li>
-          <li class="p-3.5 rounded-xl bg-parchment border border-ochre/15">
-            <strong>INTER TV NOTÍCIA / GLOBOPLAY.</strong> Pedal da Carne de Sol é realizado em Carlos Chagas (Rota Minas-Bahia). Disponível em: <a href="https://globoplay.globo.com/v/12609421/" target="_blank" rel="noopener noreferrer" class="text-terracotta underline break-all">https://globoplay.globo.com/v/12609421/</a>. Acesso em: 08 dez. 2026.
+          <li class="p-3 rounded-xl bg-parchment border border-ochre/15">
+            <strong>Inter TV / Globoplay:</strong> Pedal da Carne de Sol é realizado em Carlos Chagas (<a href="https://globoplay.globo.com/v/12609421/" target="_blank" rel="noopener noreferrer" class="text-terracotta underline">globoplay.globo.com</a>).
           </li>
-          <li class="p-3.5 rounded-xl bg-parchment border border-ochre/15">
-            <strong>ROTA BAHIA-MINAS & EVENTOS REGIONAIS.</strong> Referências territoriais e de eventos em Carlos Chagas, MG (Pedal da Carne de Sol / Sympla / Fotop). Disponível em: <a href="https://www.rotabahiaminas.com.br/pote-teofilootoni" target="_blank" rel="noopener noreferrer" class="text-terracotta underline break-all">https://www.rotabahiaminas.com.br/pote-teofilootoni</a>. Acesso em: 08 dez. 2026.
+          <li class="p-3 rounded-xl bg-parchment border border-ochre/15">
+            <strong>IBGE Cidades:</strong> Panorama de Carlos Chagas - MG (<a href="https://cidades.ibge.gov.br/brasil/mg/carlos-chagas/panorama" target="_blank" rel="noopener noreferrer" class="text-terracotta underline">cidades.ibge.gov.br</a>).
           </li>
-          <li class="p-3.5 rounded-xl bg-parchment border border-ochre/15">
-            <strong>IBGE – INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA.</strong> IBGE Cidades: Panorama de Carlos Chagas - MG (População, Área Territorial e Pesquisa da Pecuária Municipal). Disponível em: <a href="https://cidades.ibge.gov.br/brasil/mg/carlos-chagas/panorama" target="_blank" rel="noopener noreferrer" class="text-terracotta underline break-all">https://cidades.ibge.gov.br/brasil/mg/carlos-chagas/panorama</a>. Acesso em: 26 nov. 2026.
+          <li class="p-3 rounded-xl bg-parchment border border-ochre/15">
+            <strong>Prefeitura Municipal de Carlos Chagas:</strong> História e cultura local (<a href="https://www.carloschagas.mg.gov.br/" target="_blank" rel="noopener noreferrer" class="text-terracotta underline">carloschagas.mg.gov.br</a>).
           </li>
-          <li class="p-3.5 rounded-xl bg-parchment border border-ochre/15">
-            <strong>PREFEITURA MUNICIPAL DE CARLOS CHAGAS.</strong> História, cultura e turismo do município de Carlos Chagas - MG. Disponível em: <a href="https://www.carloschagas.mg.gov.br/" target="_blank" rel="noopener noreferrer" class="text-terracotta underline break-all">https://www.carloschagas.mg.gov.br/</a>. Acesso em: 26 nov. 2026.
-          </li>
-          <li class="p-3.5 rounded-xl bg-parchment border border-ochre/15">
-            <strong>UFLA – UNIVERSIDADE FEDERAL DE LAVRAS.</strong> Carnes salgadas e desidratadas: processo de fabricação da carne de sol. Disponível em: <a href="https://sip.prg.ufla.br/" target="_blank" rel="noopener noreferrer" class="text-terracotta underline break-all">https://sip.prg.ufla.br/</a>. Acesso em: 26 nov. 2026.
-          </li>
-          <li class="p-3.5 rounded-xl bg-parchment border border-ochre/15">
-            <strong>WIKIPÉDIA.</strong> Carlos Chagas (Minas Gerais): História e Agropecuária do Vale do Mucuri. Disponível em: <a href="https://pt.wikipedia.org/wiki/Carlos_Chagas_(Minas_Gerais)" target="_blank" rel="noopener noreferrer" class="text-terracotta underline break-all">https://pt.wikipedia.org/wiki/Carlos_Chagas_(Minas_Gerais)</a>. Acesso em: 26 nov. 2026.
+          <li class="p-3 rounded-xl bg-parchment border border-ochre/15">
+            <strong>UFLA:</strong> Carnes salgadas e desidratadas — processo da carne de sol (<a href="https://sip.prg.ufla.br/" target="_blank" rel="noopener noreferrer" class="text-terracotta underline">sip.prg.ufla.br</a>).
           </li>
         </ul>
       </article>
-
-      <!-- Entrevistados e Autoria das Fotos -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <article class="bg-white rounded-2xl p-6 border border-ochre/25 shadow-sm space-y-3">
-          <div class="flex items-center justify-between">
-            <h2 class="font-editorial text-xl font-bold text-charcoal">Entrevistados Locais</h2>
-            <button type="button" onclick="toggleStudentModal()" class="text-xs text-terracotta font-semibold hover:underline cursor-pointer">
-              Editar
-            </button>
-          </div>
-          <p class="text-sm text-warmGray leading-relaxed">
-            Agradecemos aos trabalhadores e comerciantes de <strong>Carlos Chagas, MG</strong> que concederam entrevista e autorizaram o registro fotográfico para este trabalho escolar:
-          </p>
-          <div class="p-4 rounded-xl bg-ochreLight/50 border border-ochre/30 text-sm text-charcoal space-y-1">
-            <div id="fontes-interview-name" class="font-bold text-terracotta">
-              Sr. José Carlos (Exemplo — clique em Editar para colocar o nome real)
-            </div>
-            <div id="fontes-interview-role" class="text-warmGray">
-              Açougueiro local · Carlos Chagas, MG (Autorizado em 07/12/2026)
-            </div>
-          </div>
-        </article>
-
-        <article class="bg-white rounded-2xl p-6 border border-ochre/25 shadow-sm space-y-3">
-          <h2 class="font-editorial text-xl font-bold text-charcoal">Ficha Técnica do Projeto</h2>
-          <ul class="text-sm text-warmGray space-y-2">
-            <li><strong class="text-charcoal">Escola:</strong> Escola Estadual Dr. João Beraldo</li>
-            <li><strong class="text-charcoal">Turma:</strong> 3º Ano do Ensino Médio</li>
-            <li><strong class="text-charcoal">Professor Orientador:</strong> Prof. André Gomes</li>
-            <li><strong class="text-charcoal">Município:</strong> Carlos Chagas, Minas Gerais</li>
-            <li><strong class="text-charcoal">Imagens:</strong> Fotografias próprias registradas pelos alunos com autorização prévia dos estabelecimentos locais.</li>
-          </ul>
-        </article>
-      </div>
     </section>
 
   </main>
@@ -1234,10 +1200,10 @@
         <nav aria-label="Links do rodapé" class="md:col-span-2 flex flex-wrap md:flex-col gap-1.5 text-xs sm:text-sm">
           <span class="text-[11px] font-bold uppercase tracking-wider text-ochreLight mb-0.5 w-full">Páginas</span>
           <a href="#inicio" onclick="switchPage('inicio'); return false;" class="hover:text-ochreLight transition">Início</a>
-          <a href="#patrimonio" onclick="switchPage('patrimonio'); return false;" class="hover:text-ochreLight transition">Patrimônio</a>
+          <a href="#patrimonio-material" onclick="switchPage('patrimonio-material'); return false;" class="hover:text-ochreLight transition">Patrimônio Material</a>
+          <a href="#patrimonio-imaterial" onclick="switchPage('patrimonio-imaterial'); return false;" class="hover:text-ochreLight transition">Patrimônio Imaterial</a>
           <a href="#como-e-feita" onclick="switchPage('como-e-feita'); return false;" class="hover:text-ochreLight transition">Como é feita</a>
           <a href="#onde-encontrar" onclick="switchPage('onde-encontrar'); return false;" class="hover:text-ochreLight transition">Onde encontrar</a>
-          <a href="#fontes" onclick="switchPage('fontes'); return false;" class="hover:text-ochreLight transition">Fontes</a>
         </nav>
 
         <!-- Destaque do Desenvolvedor com Link para o Instagram -->
